@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/interim/_state/
+data/raw_sample/
+tests/output/
+.venv/
+data/interim/*.csv
