@@ -1,0 +1,2 @@
+# keep raw files byte-for-byte so their sha256 still matches after a git clone
+data/raw/** -text

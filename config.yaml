@@ -1,88 +1,147 @@
-# Project 17 - Africa & MENA Country Development Profiles
-# Every path, address, window and threshold the pipeline uses lives here.
+# All settings live here. The code never has addresses or years typed inside it.
 
-project:
-  name: africa_mena_development
-  team: team_XX            # replace XX with your team number
+# REQUIRED: write a real email before running (the scraping ethics rule asks for it)
+contact_email: "bavlyosam21@gmail.com"
 
-# Personal twist from the instructor. Change these values only.
-scope:
-  year_start: 2005         # 20-year window (inclusive); 2025 is still almost empty at the World Bank
-  year_end: 2024
-  # World Bank region names we keep (regular expression on the "Region" column).
-  region_pattern: "Sub-Saharan Africa|Middle East"
-  focus_country: EGY
-  neighbours: [LBY, SDN, ISR, PSE, JOR]   # Egypt + 5 neighbours for the line chart
-  # The newer World Bank region 'Middle East, North Africa, Afghanistan & Pakistan'
-  # holds AFG and PAK, and every version holds Malta: none is African or Middle Eastern.
-  exclude_countries: [AFG, PAK, MLT]   # MLT (Malta) is European
-  change_years: 10         # 10-year change: value(year_end) - value(year_end - 10)
-
-paths:
-  raw: data/raw
-  interim: data/interim
-  rejected: data/rejected
-  final: data/final
-  reports: reports
-  figures: reports/figures
-  log_file: logs/pipeline.log
-  overrides: config/country_name_overrides.csv
+years:
+  start: 2006
+  end: 2025        # 20 years
 
 http:
-  user_agent: "DW-Course-Project17/1.0 (student project; contact: team_email@example.com)"
-  timeout_seconds: 30
-  max_attempts: 4          # 1 try + 3 retries
-  backoff_seconds: 2       # wait 2, 4, 8 seconds between retries
-  polite_wait_seconds: 1.0 # at least 1 second between requests
+  timeout_seconds: 60
+  max_retries: 4
+  backoff_seconds: 2      # wait 2, 4, 8 ... seconds between retries
+  delay_seconds: 1.5      # pause between requests (the rule is at least 1 second)
 
-sources:
-  world_bank:
-    # One zip per indicator. Each zip has the data CSV (4 metadata lines above
-    # the header, one column per year) and a country metadata CSV.
-    url_template: "https://api.worldbank.org/v2/en/indicator/{code}?downloadformat=csv"
-    landing_page: "https://datacatalog.worldbank.org/search/dataset/0037712/World-Development-Indicators"
-    indicators:
-      IT.NET.USER.ZS:   {column: internet_users_pct,       unit: "% of population", kind: percent}
-      SP.DYN.LE00.IN:   {column: life_expectancy_years,    unit: "years",           kind: life_expectancy}
-      NY.GDP.PCAP.PP.CD: {column: gdp_per_capita_ppp_usd,  unit: "current international $", kind: positive}
-      SE.ADT.LITR.ZS:   {column: adult_literacy_pct,       unit: "% of people 15+", kind: percent}
-      SE.XPD.TOTL.GD.ZS: {column: education_spending_pct_gdp, unit: "% of GDP",      kind: percent}
-  un_sdg:
-    base_url: "https://unstats.un.org/sdgapi/v1/sdg"
-    page_size: 1000
-    series:
-      SH_DYN_MORT: {column: under5_mortality_per_1000,   unit: "deaths per 1,000 live births", kind: mortality}
-      SH_STA_BRTC: {column: skilled_birth_attendance_pct, unit: "% of births",    kind: percent}
-      IT_USE_ii99: {column: un_internet_users_pct,       unit: "% of individuals", kind: percent}
-    # Keep only the "total" value of every nested dimension.
-    total_values: [BOTHSEX, ALLAGE, ALLAREA, _T, G, "<5Y", "_Z"]
-  wikipedia_hdi:
-    url: "https://en.wikipedia.org/wiki/List_of_countries_by_Human_Development_Index"
-    robots_url: "https://en.wikipedia.org/robots.txt"
-    table_heading_keyword: "Country or territory"
-    cache_max_age_days: 30   # reuse the cached page; a new snapshot at most once a month
+worldbank:
+  # "CSV file" link on https://datacatalog.worldbank.org/search/dataset/0037712/World-Development-Indicators
+  url: https://datacatalogfiles.worldbank.org/ddh-published/0037712/DR0095335/WDI_CSV_2026_11_11.zip
+  indicators:
+    NY.GDP.PCAP.PP.KD: income_per_person
+    SP.DYN.LE00.IN: life_expectancy
+    IT.NET.USER.ZS: internet_users_pct
+    SE.PRM.CMPT.ZS: primary_completion_rate
+    SE.SEC.ENRR: secondary_enrolment_gross
+
+un_sdg:
+  base_url: https://unstats.un.org/sdgapi/v1/sdg
+  page_size: 1000
+  series:
+    SE_PRE_PARTN: preprimary_participation_pct   # education
+    SH_DYN_MORT: under5_mortality                # health
+    SI_POV_DAY1: extreme_poverty_pct             # income
+    IT_USE_ii99: internet_users_pct_un           # internet
+
+  # which value of each dimension means "everyone"; all other values are splits
+  totals:
+    Sex: [BOTHSEX]
+    Location: [ALLAREA]
+    Age: [ALLAGE, "<5Y"]        # "<5Y" is the normal age group of under-5 mortality
+
+wikipedia:
+  url: https://en.wikipedia.org/wiki/List_of_countries_by_Human_Development_Index
+  robots_url: https://en.wikipedia.org/robots.txt
+  hdi_year: 2025        # the year in the page's HDI column
+  periods:              # the years written in the page's other two headers
+    rank_change: "2020-2025"
+    growth: "2010-2025"
 
 cleaning:
-  max_fill_gap_years: 3        # fill only interior gaps of 1-3 missing years
-  fuzzy_accept_score: 90       # accept automatically at or above this similarity (%)
-  fuzzy_review_score: 75       # 75-89: written to the review file, not accepted
-  extreme_zscore: 4            # flag values this far from the indicator median (robust z)
+  max_gap_years: 3      # fill a gap only if it has 3 empty years or fewer
+  fuzzy_threshold: 0.80
+  # names that are too different for a fuzzy match, checked by hand
+  reviewed_names:
+    CIV: Ivory Coast
+    COG: Republic of the Congo
+    IRN: Iran
+    SYR: Syria
+  # allowed values [lowest, highest]; anything outside becomes missing
+  valid_range:
+    income_per_person: [100, 300000]
+    life_expectancy: [30, 90]
+    internet_users_pct: [0, 100]
+    primary_completion_rate: [0, 200]       # can pass 100: pupils older than the age group
+    secondary_enrolment_gross: [0, 200]     # gross rate, same reason
+    preprimary_participation_pct: [0, 100]
+    under5_mortality: [0, 400]
+    extreme_poverty_pct: [0, 100]
+    internet_users_pct_un: [0, 100]
 
-validation:
-  life_expectancy_min: 30
-  life_expectancy_max: 90
-  mortality_max: 400
-  internet_gap_max_points: 15  # WB vs UN internet values should agree within this
-  internet_agree_share_min: 0.90
+analysis:
+  end_year: 2023        # the 10-year change is 2013 to 2023 (later years are emptier)
+  percent_change: [income_per_person]
+  lower_is_better: [under5_mortality, extreme_poverty_pct]
+  main_column: life_expectancy
+  neighbours: [EGY, LBY, SDN, PSE, JOR, SAU]
+  label_in_scatter: [EGY, QAT, NGA, ZAF, GNQ, CAF, TCD, ISR, DZA, BDI]
 
-figures:
-  dpi: 120
-
-# The project's main numeric column (figure 5: before and after cleaning)
-main_column:
-  column: internet_users_pct
-  indicator_code: IT.NET.USER.ZS
-  unit: "% of population"
-
-publish:
-  update_readme: true     # write row counts and figure findings into README.md
+# Project countries: ISO3 code: [UN M49 code, region]
+countries:
+  DZA: [12, Northern Africa]
+  EGY: [818, Northern Africa]
+  LBY: [434, Northern Africa]
+  MAR: [504, Northern Africa]
+  SDN: [729, Northern Africa]
+  TUN: [788, Northern Africa]
+  BDI: [108, Eastern Africa]
+  COM: [174, Eastern Africa]
+  DJI: [262, Eastern Africa]
+  ERI: [232, Eastern Africa]
+  ETH: [231, Eastern Africa]
+  KEN: [404, Eastern Africa]
+  MDG: [450, Eastern Africa]
+  MWI: [454, Eastern Africa]
+  MUS: [480, Eastern Africa]
+  MOZ: [508, Eastern Africa]
+  RWA: [646, Eastern Africa]
+  SYC: [690, Eastern Africa]
+  SOM: [706, Eastern Africa]
+  SSD: [728, Eastern Africa]
+  UGA: [800, Eastern Africa]
+  TZA: [834, Eastern Africa]
+  ZMB: [894, Eastern Africa]
+  ZWE: [716, Eastern Africa]
+  AGO: [24, Middle Africa]
+  CMR: [120, Middle Africa]
+  CAF: [140, Middle Africa]
+  TCD: [148, Middle Africa]
+  COG: [178, Middle Africa]
+  COD: [180, Middle Africa]
+  GNQ: [226, Middle Africa]
+  GAB: [266, Middle Africa]
+  STP: [678, Middle Africa]
+  BWA: [72, Southern Africa]
+  SWZ: [748, Southern Africa]
+  LSO: [426, Southern Africa]
+  NAM: [516, Southern Africa]
+  ZAF: [710, Southern Africa]
+  BEN: [204, Western Africa]
+  BFA: [854, Western Africa]
+  CPV: [132, Western Africa]
+  CIV: [384, Western Africa]
+  GMB: [270, Western Africa]
+  GHA: [288, Western Africa]
+  GIN: [324, Western Africa]
+  GNB: [624, Western Africa]
+  LBR: [430, Western Africa]
+  MLI: [466, Western Africa]
+  MRT: [478, Western Africa]
+  NER: [562, Western Africa]
+  NGA: [566, Western Africa]
+  SEN: [686, Western Africa]
+  SLE: [694, Western Africa]
+  TGO: [768, Western Africa]
+  BHR: [48, Middle East]
+  IRN: [364, Middle East]
+  IRQ: [368, Middle East]
+  ISR: [376, Middle East]
+  JOR: [400, Middle East]
+  KWT: [414, Middle East]
+  LBN: [422, Middle East]
+  OMN: [512, Middle East]
+  PSE: [275, Middle East]
+  QAT: [634, Middle East]
+  SAU: [682, Middle East]
+  SYR: [760, Middle East]
+  ARE: [784, Middle East]
+  YEM: [887, Middle East]
