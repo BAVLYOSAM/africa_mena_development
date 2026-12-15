@@ -1,0 +1,194 @@
+raw_row,hdi_group,rank,rank_change,wikipedia_name,hdi,hdi_growth
+3,Ultra high human development,1,Increase (1),Iceland,0.975,Increase 0.27%
+4,Ultra high human development,2,Decrease (1),Norway,0.973,Increase 0.18%
+5,Ultra high human development,3,Steady,Switzerland,0.971,Increase 0.18%
+6,Ultra high human development,4,Increase (4),Hong Kong,0.970,Increase 0.40%
+7,Ultra high human development,5,Steady,Denmark,0.964,Increase 0.32%
+8,Ultra high human development,6,Decrease (2),Germany,0.963,Increase 0.18%
+9,Ultra high human development,7,Decrease (1),Sweden,0.962,Increase 0.31%
+10,Ultra high human development,8,Decrease (2),Australia,0.961,Increase 0.22%
+11,Ultra high human development,9,Increase (1),Netherlands,0.960,Increase 0.25%
+12,Ultra high human development,10,Increase (4),Belgium,0.956,Increase 0.25%
+13,Ultra high human development,10,Decrease (1),Ireland,0.956,Increase 0.31%
+14,Ultra high human development,12,Decrease (2),Finland,0.950,Increase 0.21%
+15,Ultra high human development,12,Increase (11),United Arab Emirates,0.950,Increase 0.51%
+16,Ultra high human development,14,Decrease (2),Singapore,0.949,Increase 0.40%
+17,Ultra high human development,15,Increase (1),South Korea,0.948,Increase 0.37%
+18,Ultra high human development,15,Increase (2),United Kingdom,0.948,Increase 0.21%
+19,Ultra high human development,17,Decrease (4),New Zealand,0.941,Increase 0.16%
+20,Ultra high human development,18,Increase (2),United States,0.940,Increase 0.15%
+21,Ultra high human development,19,Decrease (4),Canada,0.938,Increase 0.14%
+22,Ultra high human development,19,Decrease (2),Luxembourg,0.938,Increase 0.21%
+23,Ultra high human development,21,Decrease (2),Liechtenstein,0.937,Increase 0.17%
+24,Ultra high human development,22,Increase (7),Malta,0.936,Increase 0.54%
+25,Ultra high human development,22,Increase (2),Slovenia,0.936,Increase 0.30%
+26,Ultra high human development,24,Increase (1),Cyprus,0.935,Increase 0.50%
+27,Ultra high human development,25,Decrease (4),Japan,0.930,Increase 0.18%
+28,Ultra high human development,26,Decrease (5),Austria,0.926,Increase 0.11%
+29,Ultra high human development,26,Increase (2),Spain,0.926,Increase 0.38%
+30,Ultra high human development,28,Decrease (3),France,0.924,Increase 0.27%
+31,Ultra high human development,29,Increase (19),Andorra,0.923,Increase 0.46%
+32,Ultra high human development,30,Increase (7),Saudi Arabia,0.922,Increase 0.69%
+33,Ultra high human development,31,Steady,Italy,0.921,Increase 0.26%
+34,Ultra high human development,32,Increase (5),Poland,0.918,Increase 0.51%
+35,Ultra high human development,33,Decrease (1),Greece,0.917,Increase 0.30%
+36,Ultra high human development,34,Decrease (9),Israel,0.912,Increase 0.14%
+37,Ultra high human development,35,Steady,Bahrain,0.911,Increase 0.69%
+38,Ultra high human development,36,Decrease (3),Czech Republic,0.910,Increase 0.23%
+39,Ultra high human development,37,Decrease (8),Estonia,0.904,Increase 0.26%
+41,Very high human development,38,Increase (2),Qatar,0.898,Increase 0.49%
+42,Very high human development,39,Increase (6),Chile,0.897,Increase 0.59%
+43,Very high human development,40,Decrease (6),Lithuania,0.895,Increase 0.33%
+44,Very high human development,41,Increase (3),Croatia,0.893,Increase 0.48%
+45,Very high human development,41,Increase (1),San Marino,0.893,Increase 0.14%
+46,Very high human development,43,Decrease (7),Brunei,0.892,Increase 0.17%
+47,Very high human development,43,Decrease (2),Portugal,0.892,Increase 0.43%
+48,Very high human development,45,Decrease (3),Slovakia,0.889,Increase 0.29%
+49,Very high human development,46,Decrease (7),Latvia,0.887,Increase 0.43%
+50,Very high human development,47,Decrease (1),Hungary,0.878,Increase 0.32%
+51,Very high human development,48,Increase (5),Montenegro,0.872,Increase 0.49%
+52,Very high human development,49,Increase (18),Albania,0.864,Increase 0.79%
+53,Very high human development,49,Increase (2),Turkey,0.864,Increase 0.94%
+54,Very high human development,51,Increase (13),Kazakhstan,0.863,Increase 0.74%
+55,Very high human development,52,Decrease (3),Argentina,0.861,Increase 0.25%
+56,Very high human development,53,Increase (2),Uruguay,0.859,Increase 0.55%
+57,Very high human development,54,Decrease (3),Oman,0.858,Increase 0.38%
+58,Very high human development,55,Decrease (5),Antigua and Barbuda,0.857,Increase 0.20%
+59,Very high human development,55,Increase (4),Kuwait,0.857,Increase 0.32%
+60,Very high human development,57,Increase (3),Georgia,0.854,Increase 0.66%
+61,Very high human development,58,Decrease (4),Russia,0.853,Increase 0.36%
+62,Very high human development,59,Decrease (12),Seychelles,0.851,Increase 0.77%
+63,Very high human development,60,Increase (2),The Bahamas,0.848,Increase 0.22%
+64,Very high human development,60,Decrease (3),Bulgaria,0.848,Increase 0.43%
+65,Very high human development,62,Decrease (6),Romania,0.847,Increase 0.26%
+66,Very high human development,63,Decrease (6),Saint Kitts and Nevis,0.844,Increase 0.41%
+67,Very high human development,64,Increase (4),Panama,0.842,Increase 0.55%
+68,Very high human development,64,Increase (2),Serbia,0.842,Increase 0.54%
+69,Very high human development,66,Decrease (4),Costa Rica,0.838,Increase 0.54%
+70,Very high human development,67,Decrease (6),Belarus,0.836,Increase 0.29%
+71,Very high human development,68,Increase (9),North Macedonia,0.826,Increase 0.65%
+72,Very high human development,69,Increase (4),Bosnia and Herzegovina,0.822,Increase 0.84%
+73,Very high human development,69,Increase (1),Mauritius,0.822,Increase 0.59%
+74,Very high human development,71,Decrease (1),Malaysia,0.819,Increase 0.33%
+75,Very high human development,72,Decrease (7),Palau,0.818,Increase 0.32%
+76,Very high human development,73,Decrease (4),Trinidad and Tobago,0.816,Increase 0.17%
+77,Very high human development,74,Increase (1),China,0.813,Increase 0.92%
+78,Very high human development,75,Decrease (4),Grenada,0.813,Increase 0.27%
+79,Very high human development,76,Increase (17),Armenia,0.811,Increase 0.45%
+80,Very high human development,77,Increase (6),Moldova,0.810,Increase 0.73%
+81,Very high human development,78,Increase (2),Saint Vincent and the Grenadines,0.807,Increase 0.53%
+82,Very high human development,78,Decrease (5),Ukraine,0.807,Increase 0.36%
+83,Very high human development,80,Increase (1),Iran,0.804,Increase 0.28%
+84,Very high human development,81,Increase (8),Mexico,0.802,Increase 0.44%
+85,Very high human development,81,Increase (4),Peru,0.802,Increase 0.63%
+87,High human development,83,Increase (7),Azerbaijan,0.798,Increase 0.45%
+88,High human development,83,Decrease (1),Brazil,0.798,Increase 0.43%
+89,High human development,83,Increase (3),Colombia,0.798,Increase 0.50%
+90,High human development,86,Decrease (7),Thailand,0.796,Increase 0.58%
+91,High human development,87,Decrease (12),Barbados,0.794,Decrease 0.08%
+92,High human development,88,Decrease (4),Dominican Republic,0.789,Increase 0.65%
+93,High human development,89,Increase (8),Ecuador,0.784,Increase 0.42%
+94,High human development,90,Increase (11),Maldives,0.780,Increase 0.65%
+95,High human development,91,Decrease (13),Sri Lanka,0.779,Increase 0.27%
+96,High human development,92,Increase (22),Guyana,0.778,Increase 1.34%
+97,High human development,93,Increase (9),Algeria,0.775,Increase 0.48%
+98,High human development,93,Decrease (7),Tonga,0.775,Increase 0.50%
+99,High human development,95,Increase (4),Mongolia,0.771,Increase 0.66%
+100,High human development,96,Decrease (5),Dominica,0.769,Increase 0.13%
+101,High human development,96,Decrease (2),Vietnam,0.769,Increase 0.82%
+102,High human development,98,Decrease (2),Paraguay,0.767,Increase 0.46%
+103,High human development,99,Increase (6),Uzbekistan,0.766,Increase 0.73%
+104,High human development,100,Decrease (3),Fiji,0.764,Increase 0.56%
+105,High human development,101,Decrease (15),Cuba,0.761,Decrease 0.19%
+106,High human development,101,Decrease (1),Turkmenistan,0.761,Increase 0.57%
+107,High human development,103,Decrease (8),Jordan,0.760,Increase 0.25%
+108,High human development,104,Increase (2),Indonesia,0.756,Increase 0.83%
+109,High human development,105,Decrease (2),Saint Lucia,0.753,Increase 0.04%
+110,High human development,106,Increase (2),Gabon,0.746,Increase 0.80%
+111,High human development,106,Decrease (2),Tunisia,0.746,Increase 0.21%
+112,High human development,108,Increase (16),Kyrgyzstan,0.745,Increase 0.81%
+113,High human development,109,Increase (9),Bolivia,0.742,Increase 0.45%
+114,High human development,110,Increase (3),Egypt,0.741,Increase 0.68%
+115,High human development,111,Decrease (19),Lebanon,0.739,Decrease 0.11%
+116,High human development,112,Increase (5),Namibia,0.738,Increase 1.17%
+117,High human development,113,Increase (7),Tajikistan,0.735,Increase 0.59%
+118,High human development,114,Decrease (3),Suriname,0.734,Increase 0.16%
+119,High human development,115,Decrease (8),Botswana,0.733,Increase 0.83%
+120,High human development,116,Decrease (5),Jamaica,0.730,Increase 0.22%
+121,High human development,117,Decrease (2),Samoa,0.730,Increase 0.42%
+122,High human development,118,Decrease (10),South Africa,0.727,Increase 0.58%
+123,High human development,119,Increase (3),Philippines,0.723,Increase 0.58%
+124,High human development,120,Increase (1),Libya,0.722,Decrease 0.30%
+125,High human development,120,Increase (7),Morocco,0.722,Increase 1.17%
+126,High human development,122,Decrease (8),Belize,0.721,Increase 0.18%
+127,High human development,123,Decrease (4),Marshall Islands,0.720,—
+128,High human development,124,Decrease (1),Venezuela,0.719,Decrease 0.44%
+129,High human development,125,Steady,Bhutan,0.710,Increase 1.18%
+130,High human development,126,Increase (2),Cape Verde,0.703,Increase 0.55%
+131,High human development,127,Increase (8),India,0.700,Increase 1.16%
+133,Medium human development,128,Increase (1),Iraq,0.696,Increase 0.45%
+134,Medium human development,129,Decrease (3),Tuvalu,0.695,Increase 0.62%
+135,Medium human development,130,Increase (1),Nauru,0.693,Increase 1.24%
+136,Medium human development,131,Increase (2),Nicaragua,0.691,Increase 0.64%
+137,Medium human development,132,Decrease (24),State of Palestine,0.688,Decrease 0.04%
+138,Medium human development,133,Increase (4),Eswatini,0.686,Increase 1.63%
+139,Medium human development,134,Decrease (2),Bangladesh,0.681,Increase 1.36%
+140,Medium human development,134,Decrease (4),El Salvador,0.681,Increase 0.18%
+141,Medium human development,136,Increase (3),Kiribati,0.672,Increase 1.06%
+142,Medium human development,137,Decrease (1),Equatorial Guinea,0.668,Increase 0.52%
+143,Medium human development,138,Steady,Guatemala,0.666,Increase 0.47%
+144,Medium human development,139,Decrease (6),Timor-Leste,0.664,Increase 0.31%
+145,Medium human development,140,Steady,Republic of the Congo,0.655,Increase 0.35%
+146,Medium human development,141,Steady,São Tomé and Príncipe,0.642,Increase 0.84%
+147,Medium human development,142,Increase (2),Ghana,0.640,Increase 0.94%
+148,Medium human development,143,Increase (6),Kenya,0.635,Increase 0.96%
+149,Medium human development,144,Increase (5),Nepal,0.633,Increase 1.00%
+150,Medium human development,145,Decrease (1),Honduras,0.632,Increase 0.36%
+151,Medium human development,146,Increase (1),Cambodia,0.629,Increase 0.96%
+152,Medium human development,147,Increase (2),Zimbabwe,0.626,Increase 1.15%
+153,Medium human development,148,Increase (5),Angola,0.624,Increase 0.99%
+154,Medium human development,149,Increase (3),Comoros,0.621,Increase 1.02%
+155,Medium human development,150,Decrease (3),Federated States of Micronesia,0.619,Increase 0.39%
+156,Medium human development,151,Decrease (5),Vanuatu,0.617,Increase 0.42%
+157,Medium human development,152,Decrease (10),Laos,0.616,Increase 0.75%
+158,Medium human development,153,Decrease (10),Myanmar,0.614,Increase 1.01%
+159,Medium human development,154,Increase (2),Zambia,0.600,Increase 0.81%
+160,Medium human development,155,Decrease (1),Solomon Islands,0.598,Increase 0.30%
+161,Medium human development,156,Decrease (1),Cameroon,0.595,Increase 0.95%
+162,Medium human development,157,Increase (5),Rwanda,0.593,Increase 1.10%
+163,Medium human development,158,Increase (7),Ivory Coast,0.590,Increase 1.70%
+164,Medium human development,159,Increase (1),Papua New Guinea,0.590,Increase 1.08%
+165,Medium human development,160,Decrease (2),Uganda,0.585,Increase 0.84%
+166,Medium human development,161,Increase (3),Togo,0.582,Increase 1.28%
+167,Medium human development,162,Decrease (2),Mauritania,0.578,Increase 0.69%
+168,Medium human development,163,Decrease (2),Tanzania,0.570,Increase 0.76%
+169,Medium human development,164,Increase (2),Nigeria,0.568,Increase 0.85%
+170,Medium human development,165,Decrease (8),Syria,0.563,Decrease 1.10%
+171,Medium human development,166,Increase (2),Lesotho,0.560,Increase 1.15%
+172,Medium human development,166,Increase (1),Pakistan,0.560,Increase 0.81%
+173,Medium human development,168,Decrease (6),Haiti,0.554,Increase 1.38%
+175,Low human development,169,Increase (1),The Gambia,0.543,Increase 1.11%
+176,Low human development,169,Steady,Senegal,0.543,Increase 0.91%
+177,Low human development,171,Increase (9),Democratic Republic of the Congo,0.534,Increase 1.22%
+178,Low human development,172,Increase (3),Ethiopia,0.533,Increase 1.81%
+179,Low human development,173,Steady,Guinea-Bissau,0.526,Increase 1.03%
+180,Low human development,174,Increase (1),Liberia,0.522,Increase 1.07%
+181,Low human development,175,Increase (3),Djibouti,0.521,Increase 1.88%
+182,Low human development,176,Decrease (1),Benin,0.516,Increase 0.53%
+183,Low human development,176,Decrease (5),Malawi,0.516,Increase 0.57%
+184,Low human development,178,Increase (3),Guinea,0.513,Increase 1.20%
+185,Low human development,179,Steady,Eritrea,0.510,Increase 0.79%
+186,Low human development,180,Increase (4),Mozambique,0.503,Increase 1.27%
+187,Low human development,180,Increase (2),Sierra Leone,0.503,Increase 0.93%
+188,Low human development,182,Decrease (8),Afghanistan,0.502,Increase 0.50%
+189,Low human development,183,Decrease (11),Sudan,0.489,Increase 0.11%
+190,Low human development,184,Increase (1),Yemen,0.487,Decrease 0.11%
+191,Low human development,185,Decrease (2),Madagascar,0.480,Decrease 0.07%
+192,Low human development,186,Increase (2),Niger,0.466,Increase 2.04%
+193,Low human development,187,Decrease (1),Burkina Faso,0.464,Increase 1.47%
+194,Low human development,188,Decrease (1),Burundi,0.443,Increase 0.44%
+195,Low human development,189,Increase (1),Chad,0.435,Increase 0.83%
+196,Low human development,190,Increase (2),Central African Republic,0.432,Increase 1.30%
+197,Low human development,191,Decrease (2),Mali,0.427,Increase 0.25%
+198,Low human development,192,Steady,Somalia,0.416,—
+199,Low human development,193,Decrease (1),South Sudan,0.410,Decrease 0.72%

@@ -1,0 +1,613 @@
+iso3,country,region,indicator,start_year,end_year,start_value,end_value,change,change_unit,rank_in_region
+RWA,Rwanda,Eastern Africa,extreme_poverty_pct,2013,2023,65.2,38.6,-26.6,same unit as the indicator,1
+BDI,Burundi,Eastern Africa,extreme_poverty_pct,2013,2023,75.8,,,same unit as the indicator,
+COM,Comoros,Eastern Africa,extreme_poverty_pct,2013,2023,,6.05,,same unit as the indicator,
+DJI,Djibouti,Eastern Africa,extreme_poverty_pct,2013,2023,31.2,,,same unit as the indicator,
+ERI,Eritrea,Eastern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+ETH,Ethiopia,Eastern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+KEN,Kenya,Eastern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+MDG,Madagascar,Eastern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+MWI,Malawi,Eastern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+MUS,Mauritius,Eastern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+MOZ,Mozambique,Eastern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+SYC,Seychelles,Eastern Africa,extreme_poverty_pct,2013,2023,1.6,,,same unit as the indicator,
+SOM,Somalia,Eastern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+SSD,South Sudan,Eastern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+TZA,Tanzania,Eastern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+UGA,Uganda,Eastern Africa,extreme_poverty_pct,2013,2023,57.175,,,same unit as the indicator,
+ZMB,Zambia,Eastern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+ZWE,Zimbabwe,Eastern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+AGO,Angola,Middle Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+CMR,Cameroon,Middle Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+CAF,Central African Republic,Middle Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+TCD,Chad,Middle Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+COD,Democratic Republic of the Congo,Middle Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+GNQ,Equatorial Guinea,Middle Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+GAB,Gabon,Middle Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+COG,Republic of the Congo,Middle Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+STP,São Tomé and Príncipe,Middle Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+IRN,Iran,Middle East,extreme_poverty_pct,2013,2023,1.9,2.5,0.6,same unit as the indicator,1
+BHR,Bahrain,Middle East,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+IRQ,Iraq,Middle East,extreme_poverty_pct,2013,2023,,0.5,,same unit as the indicator,
+ISR,Israel,Middle East,extreme_poverty_pct,2013,2023,0.6,,,same unit as the indicator,
+JOR,Jordan,Middle East,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+KWT,Kuwait,Middle East,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+LBN,Lebanon,Middle East,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+OMN,Oman,Middle East,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+QAT,Qatar,Middle East,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+SAU,Saudi Arabia,Middle East,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+PSE,State of Palestine,Middle East,extreme_poverty_pct,2013,2023,,2.1,,same unit as the indicator,
+SYR,Syria,Middle East,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+ARE,United Arab Emirates,Middle East,extreme_poverty_pct,2013,2023,0.0,,,same unit as the indicator,
+YEM,Yemen,Middle East,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+DZA,Algeria,Northern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+EGY,Egypt,Northern Africa,extreme_poverty_pct,2013,2023,1.2,,,same unit as the indicator,
+LBY,Libya,Northern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+MAR,Morocco,Northern Africa,extreme_poverty_pct,2013,2023,3.7,,,same unit as the indicator,
+SDN,Sudan,Northern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+TUN,Tunisia,Northern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+BWA,Botswana,Southern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+SWZ,Eswatini,Southern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+LSO,Lesotho,Southern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+NAM,Namibia,Southern Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+ZAF,South Africa,Southern Africa,extreme_poverty_pct,2013,2023,27.875,,,same unit as the indicator,
+BEN,Benin,Western Africa,extreme_poverty_pct,2013,2023,67.1,,,same unit as the indicator,
+BFA,Burkina Faso,Western Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+CPV,Cape Verde,Western Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+GHA,Ghana,Western Africa,extreme_poverty_pct,2013,2023,41.1,,,same unit as the indicator,
+GIN,Guinea,Western Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+GNB,Guinea-Bissau,Western Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+CIV,Ivory Coast,Western Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+LBR,Liberia,Western Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+MLI,Mali,Western Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+MRT,Mauritania,Western Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+NER,Niger,Western Africa,extreme_poverty_pct,2013,2023,63.133,,,same unit as the indicator,
+NGA,Nigeria,Western Africa,extreme_poverty_pct,2013,2023,36.867,,,same unit as the indicator,
+SEN,Senegal,Western Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+SLE,Sierra Leone,Western Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+GMB,The Gambia,Western Africa,extreme_poverty_pct,2013,2023,,,,same unit as the indicator,
+TGO,Togo,Western Africa,extreme_poverty_pct,2013,2023,63.6,,,same unit as the indicator,
+ETH,Ethiopia,Eastern Africa,income_per_person,2013,2023,1696.865,2757.959,62.533,%,1
+RWA,Rwanda,Eastern Africa,income_per_person,2013,2023,2109.747,3168.031,50.162,%,2
+DJI,Djibouti,Eastern Africa,income_per_person,2013,2023,4469.074,6510.679,45.683,%,3
+KEN,Kenya,Eastern Africa,income_per_person,2013,2023,4443.371,5691.825,28.097,%,4
+MUS,Mauritius,Eastern Africa,income_per_person,2013,2023,20952.378,26471.035,26.339,%,5
+TZA,Tanzania,Eastern Africa,income_per_person,2013,2023,2924.863,3620.793,23.794,%,6
+SOM,Somalia,Eastern Africa,income_per_person,2013,2023,1197.722,1401.647,17.026,%,7
+SYC,Seychelles,Eastern Africa,income_per_person,2013,2023,24770.651,28713.667,15.918,%,8
+UGA,Uganda,Eastern Africa,income_per_person,2013,2023,2420.888,2791.056,15.291,%,9
+MOZ,Mozambique,Eastern Africa,income_per_person,2013,2023,1385.833,1512.667,9.152,%,10
+MWI,Malawi,Eastern Africa,income_per_person,2013,2023,1555.506,1649.299,6.03,%,11
+ZMB,Zambia,Eastern Africa,income_per_person,2013,2023,3535.224,3673.484,3.911,%,12
+ZWE,Zimbabwe,Eastern Africa,income_per_person,2013,2023,5031.709,5218.045,3.703,%,13
+COM,Comoros,Eastern Africa,income_per_person,2013,2023,3406.499,3508.159,2.984,%,14
+BDI,Burundi,Eastern Africa,income_per_person,2013,2023,1011.431,1033.009,2.133,%,15
+MDG,Madagascar,Eastern Africa,income_per_person,2013,2023,1610.602,1629.606,1.18,%,16
+ERI,Eritrea,Eastern Africa,income_per_person,2013,2023,,,,%,
+SSD,South Sudan,Eastern Africa,income_per_person,2013,2023,,,,%,
+COD,Democratic Republic of the Congo,Middle Africa,income_per_person,2013,2023,1342.742,1559.338,16.131,%,1
+CAF,Central African Republic,Middle Africa,income_per_person,2013,2023,996.896,1132.676,13.62,%,2
+STP,São Tomé and Príncipe,Middle Africa,income_per_person,2013,2023,5072.112,5541.302,9.25,%,3
+CMR,Cameroon,Middle Africa,income_per_person,2013,2023,4473.572,4875.251,8.979,%,4
+GAB,Gabon,Middle Africa,income_per_person,2013,2023,19836.455,18701.423,-5.722,%,5
+TCD,Chad,Middle Africa,income_per_person,2013,2023,2864.113,2433.533,-15.034,%,6
+AGO,Angola,Middle Africa,income_per_person,2013,2023,11622.978,8597.539,-26.03,%,7
+COG,Republic of the Congo,Middle Africa,income_per_person,2013,2023,8798.494,6172.288,-29.848,%,8
+GNQ,Equatorial Guinea,Middle Africa,income_per_person,2013,2023,32894.369,15302.152,-53.481,%,9
+ISR,Israel,Middle East,income_per_person,2013,2023,40095.476,47671.248,18.894,%,1
+IRN,Iran,Middle East,income_per_person,2013,2023,14734.741,17044.817,15.678,%,2
+SAU,Saudi Arabia,Middle East,income_per_person,2013,2023,57998.464,64481.844,11.179,%,3
+BHR,Bahrain,Middle East,income_per_person,2013,2023,55376.401,57819.905,4.413,%,4
+IRQ,Iraq,Middle East,income_per_person,2013,2023,13712.932,13202.323,-3.724,%,5
+ARE,United Arab Emirates,Middle East,income_per_person,2013,2023,74237.204,70239.833,-5.385,%,6
+OMN,Oman,Middle East,income_per_person,2013,2023,40854.485,37793.616,-7.492,%,7
+PSE,State of Palestine,Middle East,income_per_person,2013,2023,6142.202,5562.424,-9.439,%,8
+JOR,Jordan,Middle East,income_per_person,2013,2023,11804.123,10308.782,-12.668,%,9
+QAT,Qatar,Middle East,income_per_person,2013,2023,138046.596,116159.143,-15.855,%,10
+KWT,Kuwait,Middle East,income_per_person,2013,2023,62458.809,47790.193,-23.485,%,11
+LBN,Lebanon,Middle East,income_per_person,2013,2023,16396.497,11330.269,-30.898,%,12
+SYR,Syria,Middle East,income_per_person,2013,2023,5648.602,,,%,
+YEM,Yemen,Middle East,income_per_person,2013,2023,,,,%,
+EGY,Egypt,Northern Africa,income_per_person,2013,2023,13058.075,16691.387,27.824,%,1
+MAR,Morocco,Northern Africa,income_per_person,2013,2023,7839.032,8915.352,13.73,%,2
+DZA,Algeria,Northern Africa,income_per_person,2013,2023,14778.191,15159.324,2.579,%,3
+TUN,Tunisia,Northern Africa,income_per_person,2013,2023,12587.995,12650.962,0.5,%,4
+LBY,Libya,Northern Africa,income_per_person,2013,2023,16557.501,12476.597,-24.647,%,5
+SDN,Sudan,Northern Africa,income_per_person,2013,2023,4130.486,2181.079,-47.196,%,6
+BWA,Botswana,Southern Africa,income_per_person,2013,2023,16369.425,18932.48,15.658,%,1
+SWZ,Eswatini,Southern Africa,income_per_person,2013,2023,8951.057,10181.504,13.746,%,2
+ZAF,South Africa,Southern Africa,income_per_person,2013,2023,14681.097,13695.376,-6.714,%,3
+LSO,Lesotho,Southern Africa,income_per_person,2013,2023,2914.375,2592.457,-11.046,%,4
+NAM,Namibia,Southern Africa,income_per_person,2013,2023,11593.575,10126.236,-12.656,%,5
+CIV,Ivory Coast,Western Africa,income_per_person,2013,2023,4597.22,6520.899,41.844,%,1
+GIN,Guinea,Western Africa,income_per_person,2013,2023,2802.56,3904.824,39.331,%,2
+TGO,Togo,Western Africa,income_per_person,2013,2023,2416.378,3215.823,33.084,%,3
+BEN,Benin,Western Africa,income_per_person,2013,2023,2893.047,3721.213,28.626,%,4
+SEN,Senegal,Western Africa,income_per_person,2013,2023,3385.426,4304.761,27.156,%,5
+CPV,Cape Verde,Western Africa,income_per_person,2013,2023,7440.662,9228.46,24.027,%,6
+GHA,Ghana,Western Africa,income_per_person,2013,2023,5593.775,6808.538,21.716,%,7
+GNB,Guinea-Bissau,Western Africa,income_per_person,2013,2023,2192.593,2660.814,21.355,%,8
+BFA,Burkina Faso,Western Africa,income_per_person,2013,2023,2057.064,2486.207,20.862,%,9
+NER,Niger,Western Africa,income_per_person,2013,2023,1431.711,1712.97,19.645,%,10
+GMB,The Gambia,Western Africa,income_per_person,2013,2023,2572.447,2963.599,15.205,%,11
+MLI,Mali,Western Africa,income_per_person,2013,2023,2528.53,2861.481,13.168,%,12
+MRT,Mauritania,Western Africa,income_per_person,2013,2023,5769.729,6276.475,8.783,%,13
+SLE,Sierra Leone,Western Africa,income_per_person,2013,2023,3124.728,3034.946,-2.873,%,14
+NGA,Nigeria,Western Africa,income_per_person,2013,2023,8581.208,7843.004,-8.603,%,15
+LBR,Liberia,Western Africa,income_per_person,2013,2023,1774.521,1616.924,-8.881,%,16
+DJI,Djibouti,Eastern Africa,internet_users_pct,2013,2023,12.7,64.759,52.059,same unit as the indicator,1
+MUS,Mauritius,Eastern Africa,internet_users_pct,2013,2023,40.117,79.5,39.383,same unit as the indicator,2
+SYC,Seychelles,Eastern Africa,internet_users_pct,2013,2023,50.4,86.001,35.601,same unit as the indicator,3
+COM,Comoros,Eastern Africa,internet_users_pct,2013,2023,6.5,31.927,25.427,same unit as the indicator,4
+SOM,Somalia,Eastern Africa,internet_users_pct,2013,2023,1.5,26.12,24.62,same unit as the indicator,5
+TZA,Tanzania,Eastern Africa,internet_users_pct,2013,2023,4.4,28.432,24.032,same unit as the indicator,6
+ZWE,Zimbabwe,Eastern Africa,internet_users_pct,2013,2023,15.5,38.675,23.175,same unit as the indicator,7
+RWA,Rwanda,Eastern Africa,internet_users_pct,2013,2023,9.0,28.806,19.806,same unit as the indicator,8
+KEN,Kenya,Eastern Africa,internet_users_pct,2013,2023,13.0,32.07,19.07,same unit as the indicator,9
+ETH,Ethiopia,Eastern Africa,internet_users_pct,2013,2023,4.6,20.337,15.737,same unit as the indicator,10
+MDG,Madagascar,Eastern Africa,internet_users_pct,2013,2023,3.0,18.241,15.241,same unit as the indicator,11
+MOZ,Mozambique,Eastern Africa,internet_users_pct,2013,2023,5.5,19.946,14.446,same unit as the indicator,12
+MWI,Malawi,Eastern Africa,internet_users_pct,2013,2023,5.05,17.988,12.938,same unit as the indicator,13
+ZMB,Zambia,Eastern Africa,internet_users_pct,2013,2023,4.8,16.451,11.651,same unit as the indicator,14
+BDI,Burundi,Eastern Africa,internet_users_pct,2013,2023,1.264,7.172,5.908,same unit as the indicator,15
+UGA,Uganda,Eastern Africa,internet_users_pct,2013,2023,5.1,9.287,4.187,same unit as the indicator,16
+ERI,Eritrea,Eastern Africa,internet_users_pct,2013,2023,0.9,,,same unit as the indicator,
+SSD,South Sudan,Eastern Africa,internet_users_pct,2013,2023,2.2,,,same unit as the indicator,
+GNQ,Equatorial Guinea,Middle Africa,internet_users_pct,2013,2023,16.4,63.52,47.12,same unit as the indicator,1
+GAB,Gabon,Middle Africa,internet_users_pct,2013,2023,30.538,68.198,37.66,same unit as the indicator,2
+COG,Republic of the Congo,Middle Africa,internet_users_pct,2013,2023,6.6,43.15,36.55,same unit as the indicator,3
+STP,São Tomé and Príncipe,Middle Africa,internet_users_pct,2013,2023,23.0,58.701,35.701,same unit as the indicator,4
+CMR,Cameroon,Middle Africa,internet_users_pct,2013,2023,10.0,42.244,32.244,same unit as the indicator,5
+AGO,Angola,Middle Africa,internet_users_pct,2013,2023,13.0,37.886,24.886,same unit as the indicator,6
+COD,Democratic Republic of the Congo,Middle Africa,internet_users_pct,2013,2023,2.2,18.968,16.768,same unit as the indicator,7
+CAF,Central African Republic,Middle Africa,internet_users_pct,2013,2023,2.5,13.842,11.342,same unit as the indicator,8
+TCD,Chad,Middle Africa,internet_users_pct,2013,2023,2.5,12.036,9.536,same unit as the indicator,9
+IRQ,Iraq,Middle East,internet_users_pct,2013,2023,9.2,81.809,72.609,same unit as the indicator,1
+IRN,Iran,Middle East,internet_users_pct,2013,2023,29.95,83.711,53.761,same unit as the indicator,2
+JOR,Jordan,Middle East,internet_users_pct,2013,2023,41.4,92.534,51.134,same unit as the indicator,3
+PSE,State of Palestine,Middle East,internet_users_pct,2013,2023,46.6,86.638,40.038,same unit as the indicator,4
+SAU,Saudi Arabia,Middle East,internet_users_pct,2013,2023,60.5,100.0,39.5,same unit as the indicator,5
+OMN,Oman,Middle East,internet_users_pct,2013,2023,66.45,95.252,28.802,same unit as the indicator,6
+KWT,Kuwait,Middle East,internet_users_pct,2013,2023,75.46,99.747,24.287,same unit as the indicator,7
+ISR,Israel,Middle East,internet_users_pct,2013,2023,70.25,87.038,16.788,same unit as the indicator,8
+QAT,Qatar,Middle East,internet_users_pct,2013,2023,85.3,98.152,12.852,same unit as the indicator,9
+ARE,United Arab Emirates,Middle East,internet_users_pct,2013,2023,88.0,100.0,12.0,same unit as the indicator,10
+LBN,Lebanon,Middle East,internet_users_pct,2013,2023,70.5,81.706,11.206,same unit as the indicator,11
+BHR,Bahrain,Middle East,internet_users_pct,2013,2023,90.0,100.0,10.0,same unit as the indicator,12
+SYR,Syria,Middle East,internet_users_pct,2013,2023,26.2,,,same unit as the indicator,
+YEM,Yemen,Middle East,internet_users_pct,2013,2023,20.0,,,same unit as the indicator,
+LBY,Libya,Northern Africa,internet_users_pct,2013,2023,16.5,82.105,65.605,same unit as the indicator,1
+DZA,Algeria,Northern Africa,internet_users_pct,2013,2023,22.5,76.198,53.698,same unit as the indicator,2
+EGY,Egypt,Northern Africa,internet_users_pct,2013,2023,29.4,74.012,44.612,same unit as the indicator,3
+MAR,Morocco,Northern Africa,internet_users_pct,2013,2023,56.0,91.0,35.0,same unit as the indicator,4
+TUN,Tunisia,Northern Africa,internet_users_pct,2013,2023,43.8,73.772,29.972,same unit as the indicator,5
+SDN,Sudan,Northern Africa,internet_users_pct,2013,2023,,,,same unit as the indicator,
+NAM,Namibia,Southern Africa,internet_users_pct,2013,2023,13.9,63.695,49.795,same unit as the indicator,1
+SWZ,Eswatini,Southern Africa,internet_users_pct,2013,2023,24.7,61.333,36.633,same unit as the indicator,2
+LSO,Lesotho,Southern Africa,internet_users_pct,2013,2023,15.0,48.986,33.986,same unit as the indicator,3
+ZAF,South Africa,Southern Africa,internet_users_pct,2013,2023,46.5,78.337,31.837,same unit as the indicator,4
+BWA,Botswana,Southern Africa,internet_users_pct,2013,2023,30.0,57.68,27.68,same unit as the indicator,5
+GHA,Ghana,Western Africa,internet_users_pct,2013,2023,15.0,70.674,55.674,same unit as the indicator,1
+SEN,Senegal,Western Africa,internet_users_pct,2013,2023,13.1,59.187,46.087,same unit as the indicator,2
+MRT,Mauritania,Western Africa,internet_users_pct,2013,2023,6.2,44.956,38.756,same unit as the indicator,3
+CPV,Cape Verde,Western Africa,internet_users_pct,2013,2023,37.5,74.599,37.099,same unit as the indicator,4
+GMB,The Gambia,Western Africa,internet_users_pct,2013,2023,14.0,48.728,34.728,same unit as the indicator,5
+CIV,Ivory Coast,Western Africa,internet_users_pct,2013,2023,6.6,40.653,34.053,same unit as the indicator,6
+TGO,Togo,Western Africa,internet_users_pct,2013,2023,4.5,37.57,33.07,same unit as the indicator,7
+MLI,Mali,Western Africa,internet_users_pct,2013,2023,3.5,36.039,32.539,same unit as the indicator,8
+LBR,Liberia,Western Africa,internet_users_pct,2013,2023,3.2,31.224,28.024,same unit as the indicator,9
+GIN,Guinea,Western Africa,internet_users_pct,2013,2023,4.5,32.316,27.816,same unit as the indicator,10
+BEN,Benin,Western Africa,internet_users_pct,2013,2023,4.9,32.394,27.494,same unit as the indicator,11
+GNB,Guinea-Bissau,Western Africa,internet_users_pct,2013,2023,3.1,28.712,25.612,same unit as the indicator,12
+NGA,Nigeria,Western Africa,internet_users_pct,2013,2023,19.1,40.064,20.964,same unit as the indicator,13
+BFA,Burkina Faso,Western Africa,internet_users_pct,2013,2023,5.0,25.361,20.361,same unit as the indicator,14
+SLE,Sierra Leone,Western Africa,internet_users_pct,2013,2023,4.0,23.714,19.714,same unit as the indicator,15
+NER,Niger,Western Africa,internet_users_pct,2013,2023,1.15,12.981,11.831,same unit as the indicator,16
+DJI,Djibouti,Eastern Africa,internet_users_pct_un,2013,2023,12.7,64.8,52.1,same unit as the indicator,1
+MUS,Mauritius,Eastern Africa,internet_users_pct_un,2013,2023,40.1,79.5,39.4,same unit as the indicator,2
+SYC,Seychelles,Eastern Africa,internet_users_pct_un,2013,2023,50.4,86.0,35.6,same unit as the indicator,3
+COM,Comoros,Eastern Africa,internet_users_pct_un,2013,2023,6.5,31.9,25.4,same unit as the indicator,4
+SOM,Somalia,Eastern Africa,internet_users_pct_un,2013,2023,1.5,26.1,24.6,same unit as the indicator,5
+TZA,Tanzania,Eastern Africa,internet_users_pct_un,2013,2023,4.4,28.4,24.0,same unit as the indicator,6
+ZWE,Zimbabwe,Eastern Africa,internet_users_pct_un,2013,2023,15.5,38.7,23.2,same unit as the indicator,7
+RWA,Rwanda,Eastern Africa,internet_users_pct_un,2013,2023,9.0,28.8,19.8,same unit as the indicator,8
+KEN,Kenya,Eastern Africa,internet_users_pct_un,2013,2023,13.0,32.1,19.1,same unit as the indicator,9
+ETH,Ethiopia,Eastern Africa,internet_users_pct_un,2013,2023,4.6,20.3,15.7,same unit as the indicator,10
+MDG,Madagascar,Eastern Africa,internet_users_pct_un,2013,2023,3.0,18.2,15.2,same unit as the indicator,11
+MOZ,Mozambique,Eastern Africa,internet_users_pct_un,2013,2023,5.5,19.9,14.4,same unit as the indicator,12
+MWI,Malawi,Eastern Africa,internet_users_pct_un,2013,2023,5.1,18.0,12.9,same unit as the indicator,13
+ZMB,Zambia,Eastern Africa,internet_users_pct_un,2013,2023,4.8,16.5,11.7,same unit as the indicator,14
+BDI,Burundi,Eastern Africa,internet_users_pct_un,2013,2023,1.3,7.2,5.9,same unit as the indicator,15
+UGA,Uganda,Eastern Africa,internet_users_pct_un,2013,2023,5.1,9.3,4.2,same unit as the indicator,16
+ERI,Eritrea,Eastern Africa,internet_users_pct_un,2013,2023,0.9,,,same unit as the indicator,
+SSD,South Sudan,Eastern Africa,internet_users_pct_un,2013,2023,2.2,,,same unit as the indicator,
+GNQ,Equatorial Guinea,Middle Africa,internet_users_pct_un,2013,2023,16.4,63.5,47.1,same unit as the indicator,1
+GAB,Gabon,Middle Africa,internet_users_pct_un,2013,2023,30.5,68.2,37.7,same unit as the indicator,2
+COG,Republic of the Congo,Middle Africa,internet_users_pct_un,2013,2023,6.6,43.2,36.6,same unit as the indicator,3
+STP,São Tomé and Príncipe,Middle Africa,internet_users_pct_un,2013,2023,23.0,58.7,35.7,same unit as the indicator,4
+CMR,Cameroon,Middle Africa,internet_users_pct_un,2013,2023,10.0,42.2,32.2,same unit as the indicator,5
+AGO,Angola,Middle Africa,internet_users_pct_un,2013,2023,13.0,37.9,24.9,same unit as the indicator,6
+COD,Democratic Republic of the Congo,Middle Africa,internet_users_pct_un,2013,2023,2.2,19.0,16.8,same unit as the indicator,7
+CAF,Central African Republic,Middle Africa,internet_users_pct_un,2013,2023,2.5,13.8,11.3,same unit as the indicator,8
+TCD,Chad,Middle Africa,internet_users_pct_un,2013,2023,2.5,12.0,9.5,same unit as the indicator,9
+IRQ,Iraq,Middle East,internet_users_pct_un,2013,2023,9.2,81.8,72.6,same unit as the indicator,1
+IRN,Iran,Middle East,internet_users_pct_un,2013,2023,30.0,83.7,53.7,same unit as the indicator,2
+JOR,Jordan,Middle East,internet_users_pct_un,2013,2023,41.4,92.5,51.1,same unit as the indicator,3
+PSE,State of Palestine,Middle East,internet_users_pct_un,2013,2023,46.6,86.6,40.0,same unit as the indicator,4
+SAU,Saudi Arabia,Middle East,internet_users_pct_un,2013,2023,60.5,100.0,39.5,same unit as the indicator,5
+OMN,Oman,Middle East,internet_users_pct_un,2013,2023,66.5,95.3,28.8,same unit as the indicator,6
+KWT,Kuwait,Middle East,internet_users_pct_un,2013,2023,75.5,99.7,24.2,same unit as the indicator,7
+ISR,Israel,Middle East,internet_users_pct_un,2013,2023,70.3,87.0,16.7,same unit as the indicator,8
+QAT,Qatar,Middle East,internet_users_pct_un,2013,2023,85.3,98.2,12.9,same unit as the indicator,9
+ARE,United Arab Emirates,Middle East,internet_users_pct_un,2013,2023,88.0,100.0,12.0,same unit as the indicator,10
+LBN,Lebanon,Middle East,internet_users_pct_un,2013,2023,70.5,81.7,11.2,same unit as the indicator,11
+BHR,Bahrain,Middle East,internet_users_pct_un,2013,2023,90.0,100.0,10.0,same unit as the indicator,12
+SYR,Syria,Middle East,internet_users_pct_un,2013,2023,26.2,,,same unit as the indicator,
+YEM,Yemen,Middle East,internet_users_pct_un,2013,2023,20.0,,,same unit as the indicator,
+LBY,Libya,Northern Africa,internet_users_pct_un,2013,2023,16.5,82.1,65.6,same unit as the indicator,1
+DZA,Algeria,Northern Africa,internet_users_pct_un,2013,2023,22.5,76.2,53.7,same unit as the indicator,2
+EGY,Egypt,Northern Africa,internet_users_pct_un,2013,2023,29.4,74.0,44.6,same unit as the indicator,3
+MAR,Morocco,Northern Africa,internet_users_pct_un,2013,2023,56.0,91.0,35.0,same unit as the indicator,4
+TUN,Tunisia,Northern Africa,internet_users_pct_un,2013,2023,43.8,69.5,25.7,same unit as the indicator,5
+SDN,Sudan,Northern Africa,internet_users_pct_un,2013,2023,,,,same unit as the indicator,
+NAM,Namibia,Southern Africa,internet_users_pct_un,2013,2023,13.9,63.7,49.8,same unit as the indicator,1
+SWZ,Eswatini,Southern Africa,internet_users_pct_un,2013,2023,24.7,61.3,36.6,same unit as the indicator,2
+LSO,Lesotho,Southern Africa,internet_users_pct_un,2013,2023,15.0,49.0,34.0,same unit as the indicator,3
+ZAF,South Africa,Southern Africa,internet_users_pct_un,2013,2023,46.5,78.3,31.8,same unit as the indicator,4
+BWA,Botswana,Southern Africa,internet_users_pct_un,2013,2023,30.0,57.7,27.7,same unit as the indicator,5
+GHA,Ghana,Western Africa,internet_users_pct_un,2013,2023,15.0,70.7,55.7,same unit as the indicator,1
+SEN,Senegal,Western Africa,internet_users_pct_un,2013,2023,13.1,59.2,46.1,same unit as the indicator,2
+MRT,Mauritania,Western Africa,internet_users_pct_un,2013,2023,6.2,45.0,38.8,same unit as the indicator,3
+CPV,Cape Verde,Western Africa,internet_users_pct_un,2013,2023,37.5,74.6,37.1,same unit as the indicator,4
+GMB,The Gambia,Western Africa,internet_users_pct_un,2013,2023,14.0,48.7,34.7,same unit as the indicator,5
+CIV,Ivory Coast,Western Africa,internet_users_pct_un,2013,2023,6.6,40.7,34.1,same unit as the indicator,6
+TGO,Togo,Western Africa,internet_users_pct_un,2013,2023,4.5,37.6,33.1,same unit as the indicator,7
+MLI,Mali,Western Africa,internet_users_pct_un,2013,2023,3.5,36.0,32.5,same unit as the indicator,8
+LBR,Liberia,Western Africa,internet_users_pct_un,2013,2023,3.2,31.2,28.0,same unit as the indicator,9
+GIN,Guinea,Western Africa,internet_users_pct_un,2013,2023,4.5,32.3,27.8,same unit as the indicator,10
+BEN,Benin,Western Africa,internet_users_pct_un,2013,2023,4.9,32.4,27.5,same unit as the indicator,11
+GNB,Guinea-Bissau,Western Africa,internet_users_pct_un,2013,2023,3.1,28.7,25.6,same unit as the indicator,12
+NGA,Nigeria,Western Africa,internet_users_pct_un,2013,2023,19.1,40.1,21.0,same unit as the indicator,13
+BFA,Burkina Faso,Western Africa,internet_users_pct_un,2013,2023,5.0,25.4,20.4,same unit as the indicator,14
+SLE,Sierra Leone,Western Africa,internet_users_pct_un,2013,2023,4.0,23.7,19.7,same unit as the indicator,15
+NER,Niger,Western Africa,internet_users_pct_un,2013,2023,1.1,13.0,11.9,same unit as the indicator,16
+ZMB,Zambia,Eastern Africa,life_expectancy,2013,2023,59.445,66.349,6.904,same unit as the indicator,1
+MWI,Malawi,Eastern Africa,life_expectancy,2013,2023,60.816,67.353,6.537,same unit as the indicator,2
+MOZ,Mozambique,Eastern Africa,life_expectancy,2013,2023,57.189,63.611,6.422,same unit as the indicator,3
+ZWE,Zimbabwe,Eastern Africa,life_expectancy,2013,2023,56.842,62.775,5.933,same unit as the indicator,4
+UGA,Uganda,Eastern Africa,life_expectancy,2013,2023,62.353,68.252,5.899,same unit as the indicator,5
+ETH,Ethiopia,Eastern Africa,life_expectancy,2013,2023,62.161,67.315,5.154,same unit as the indicator,6
+SOM,Somalia,Eastern Africa,life_expectancy,2013,2023,54.016,58.816,4.8,same unit as the indicator,7
+BDI,Burundi,Eastern Africa,life_expectancy,2013,2023,59.179,63.651,4.472,same unit as the indicator,8
+TZA,Tanzania,Eastern Africa,life_expectancy,2013,2023,62.788,66.995,4.207,same unit as the indicator,9
+DJI,Djibouti,Eastern Africa,life_expectancy,2013,2023,62.116,65.987,3.871,same unit as the indicator,10
+ERI,Eritrea,Eastern Africa,life_expectancy,2013,2023,65.005,68.624,3.619,same unit as the indicator,11
+RWA,Rwanda,Eastern Africa,life_expectancy,2013,2023,64.651,67.785,3.134,same unit as the indicator,12
+COM,Comoros,Eastern Africa,life_expectancy,2013,2023,63.839,66.777,2.938,same unit as the indicator,13
+SYC,Seychelles,Eastern Africa,life_expectancy,2013,2023,73.12,75.42,2.3,same unit as the indicator,14
+KEN,Kenya,Eastern Africa,life_expectancy,2013,2023,61.729,63.646,1.917,same unit as the indicator,15
+MDG,Madagascar,Eastern Africa,life_expectancy,2013,2023,63.161,63.632,0.471,same unit as the indicator,16
+MUS,Mauritius,Eastern Africa,life_expectancy,2013,2023,74.017,73.412,-0.605,same unit as the indicator,17
+SSD,South Sudan,Eastern Africa,life_expectancy,2013,2023,58.285,57.617,-0.668,same unit as the indicator,18
+CAF,Central African Republic,Middle Africa,life_expectancy,2013,2023,49.487,57.408,7.921,same unit as the indicator,1
+CMR,Cameroon,Middle Africa,life_expectancy,2013,2023,58.73,63.7,4.97,same unit as the indicator,2
+AGO,Angola,Middle Africa,life_expectancy,2013,2023,59.705,64.617,4.912,same unit as the indicator,3
+STP,São Tomé and Príncipe,Middle Africa,life_expectancy,2013,2023,64.93,69.718,4.788,same unit as the indicator,4
+COD,Democratic Republic of the Congo,Middle Africa,life_expectancy,2013,2023,57.795,61.895,4.1,same unit as the indicator,5
+TCD,Chad,Middle Africa,life_expectancy,2013,2023,51.051,55.069,4.018,same unit as the indicator,6
+GNQ,Equatorial Guinea,Middle Africa,life_expectancy,2013,2023,59.784,63.707,3.923,same unit as the indicator,7
+COG,Republic of the Congo,Middle Africa,life_expectancy,2013,2023,62.969,65.772,2.803,same unit as the indicator,8
+GAB,Gabon,Middle Africa,life_expectancy,2013,2023,65.751,68.337,2.586,same unit as the indicator,9
+SYR,Syria,Middle East,life_expectancy,2013,2023,65.146,72.12,6.974,same unit as the indicator,1
+KWT,Kuwait,Middle East,life_expectancy,2013,2023,78.742,83.188,4.446,same unit as the indicator,2
+JOR,Jordan,Middle East,life_expectancy,2013,2023,74.282,77.814,3.532,same unit as the indicator,3
+IRQ,Iraq,Middle East,life_expectancy,2013,2023,69.047,72.324,3.277,same unit as the indicator,4
+IRN,Iran,Middle East,life_expectancy,2013,2023,75.349,77.654,2.305,same unit as the indicator,5
+SAU,Saudi Arabia,Middle East,life_expectancy,2013,2023,76.517,78.732,2.215,same unit as the indicator,6
+OMN,Oman,Middle East,life_expectancy,2013,2023,78.633,80.031,1.398,same unit as the indicator,7
+QAT,Qatar,Middle East,life_expectancy,2013,2023,80.974,82.368,1.394,same unit as the indicator,8
+YEM,Yemen,Middle East,life_expectancy,2013,2023,67.961,69.295,1.334,same unit as the indicator,9
+BHR,Bahrain,Middle East,life_expectancy,2013,2023,79.998,81.284,1.286,same unit as the indicator,10
+ISR,Israel,Middle East,life_expectancy,2013,2023,82.056,83.195,1.139,same unit as the indicator,11
+ARE,United Arab Emirates,Middle East,life_expectancy,2013,2023,81.95,82.909,0.959,same unit as the indicator,12
+LBN,Lebanon,Middle East,life_expectancy,2013,2023,78.037,77.817,-0.22,same unit as the indicator,13
+PSE,State of Palestine,Middle East,life_expectancy,2013,2023,74.14,65.17,-8.97,same unit as the indicator,14
+MAR,Morocco,Northern Africa,life_expectancy,2013,2023,72.117,75.313,3.196,same unit as the indicator,1
+SDN,Sudan,Northern Africa,life_expectancy,2013,2023,63.443,66.331,2.888,same unit as the indicator,2
+EGY,Egypt,Northern Africa,life_expectancy,2013,2023,69.632,71.633,2.001,same unit as the indicator,3
+TUN,Tunisia,Northern Africa,life_expectancy,2013,2023,74.674,76.508,1.834,same unit as the indicator,4
+DZA,Algeria,Northern Africa,life_expectancy,2013,2023,74.809,76.261,1.452,same unit as the indicator,5
+LBY,Libya,Northern Africa,life_expectancy,2013,2023,72.339,69.339,-3.0,same unit as the indicator,6
+SWZ,Eswatini,Southern Africa,life_expectancy,2013,2023,52.11,64.123,12.013,same unit as the indicator,1
+NAM,Namibia,Southern Africa,life_expectancy,2013,2023,58.468,67.385,8.917,same unit as the indicator,2
+BWA,Botswana,Southern Africa,life_expectancy,2013,2023,61.217,69.163,7.946,same unit as the indicator,3
+LSO,Lesotho,Southern Africa,life_expectancy,2013,2023,49.547,57.375,7.828,same unit as the indicator,4
+ZAF,South Africa,Southern Africa,life_expectancy,2013,2023,62.388,66.139,3.751,same unit as the indicator,5
+SLE,Sierra Leone,Western Africa,life_expectancy,2013,2023,54.051,61.786,7.735,same unit as the indicator,1
+GNB,Guinea-Bissau,Western Africa,life_expectancy,2013,2023,58.879,64.085,5.206,same unit as the indicator,2
+CIV,Ivory Coast,Western Africa,life_expectancy,2013,2023,57.057,61.944,4.887,same unit as the indicator,3
+TGO,Togo,Western Africa,life_expectancy,2013,2023,58.356,62.74,4.384,same unit as the indicator,4
+GMB,The Gambia,Western Africa,life_expectancy,2013,2023,62.252,65.86,3.608,same unit as the indicator,5
+MLI,Mali,Western Africa,life_expectancy,2013,2023,57.052,60.439,3.387,same unit as the indicator,6
+GIN,Guinea,Western Africa,life_expectancy,2013,2023,57.459,60.74,3.281,same unit as the indicator,7
+BFA,Burkina Faso,Western Africa,life_expectancy,2013,2023,57.903,61.092,3.189,same unit as the indicator,8
+GHA,Ghana,Western Africa,life_expectancy,2013,2023,62.397,65.498,3.101,same unit as the indicator,9
+SEN,Senegal,Western Africa,life_expectancy,2013,2023,65.638,68.683,3.045,same unit as the indicator,10
+NER,Niger,Western Africa,life_expectancy,2013,2023,58.364,61.183,2.819,same unit as the indicator,11
+NGA,Nigeria,Western Africa,life_expectancy,2013,2023,51.827,54.462,2.635,same unit as the indicator,12
+MRT,Mauritania,Western Africa,life_expectancy,2013,2023,65.89,68.484,2.594,same unit as the indicator,13
+CPV,Cape Verde,Western Africa,life_expectancy,2013,2023,73.481,76.059,2.578,same unit as the indicator,14
+LBR,Liberia,Western Africa,life_expectancy,2013,2023,59.992,62.163,2.171,same unit as the indicator,15
+BEN,Benin,Western Africa,life_expectancy,2013,2023,58.863,60.774,1.911,same unit as the indicator,16
+ETH,Ethiopia,Eastern Africa,preprimary_participation_pct,2013,2023,27.357,63.064,35.708,same unit as the indicator,1
+MDG,Madagascar,Eastern Africa,preprimary_participation_pct,2013,2023,33.884,63.638,29.753,same unit as the indicator,2
+ZWE,Zimbabwe,Eastern Africa,preprimary_participation_pct,2013,2023,39.182,57.587,18.405,same unit as the indicator,3
+TZA,Tanzania,Eastern Africa,preprimary_participation_pct,2013,2023,47.658,64.937,17.279,same unit as the indicator,4
+MUS,Mauritius,Eastern Africa,preprimary_participation_pct,2013,2023,91.899,81.107,-10.792,same unit as the indicator,5
+COM,Comoros,Eastern Africa,preprimary_participation_pct,2013,2023,85.526,39.655,-45.87,same unit as the indicator,6
+BDI,Burundi,Eastern Africa,preprimary_participation_pct,2013,2023,18.436,,,same unit as the indicator,
+DJI,Djibouti,Eastern Africa,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+ERI,Eritrea,Eastern Africa,preprimary_participation_pct,2013,2023,26.639,,,same unit as the indicator,
+KEN,Kenya,Eastern Africa,preprimary_participation_pct,2013,2023,,92.121,,same unit as the indicator,
+MWI,Malawi,Eastern Africa,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+MOZ,Mozambique,Eastern Africa,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+RWA,Rwanda,Eastern Africa,preprimary_participation_pct,2013,2023,,68.857,,same unit as the indicator,
+SYC,Seychelles,Eastern Africa,preprimary_participation_pct,2013,2023,,94.974,,same unit as the indicator,
+SOM,Somalia,Eastern Africa,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+SSD,South Sudan,Eastern Africa,preprimary_participation_pct,2013,2023,20.018,,,same unit as the indicator,
+UGA,Uganda,Eastern Africa,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+ZMB,Zambia,Eastern Africa,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+TCD,Chad,Middle Africa,preprimary_participation_pct,2013,2023,4.782,16.879,12.097,same unit as the indicator,1
+CMR,Cameroon,Middle Africa,preprimary_participation_pct,2013,2023,46.146,40.583,-5.563,same unit as the indicator,2
+AGO,Angola,Middle Africa,preprimary_participation_pct,2013,2023,,51.536,,same unit as the indicator,
+CAF,Central African Republic,Middle Africa,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+COD,Democratic Republic of the Congo,Middle Africa,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+GNQ,Equatorial Guinea,Middle Africa,preprimary_participation_pct,2013,2023,38.248,,,same unit as the indicator,
+GAB,Gabon,Middle Africa,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+COG,Republic of the Congo,Middle Africa,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+STP,São Tomé and Príncipe,Middle Africa,preprimary_participation_pct,2013,2023,47.367,,,same unit as the indicator,
+PSE,State of Palestine,Middle East,preprimary_participation_pct,2013,2023,52.451,68.646,16.195,same unit as the indicator,1
+OMN,Oman,Middle East,preprimary_participation_pct,2013,2023,66.956,80.681,13.725,same unit as the indicator,2
+SYR,Syria,Middle East,preprimary_participation_pct,2013,2023,33.823,44.566,10.743,same unit as the indicator,3
+LBN,Lebanon,Middle East,preprimary_participation_pct,2013,2023,78.989,79.061,0.072,same unit as the indicator,4
+ISR,Israel,Middle East,preprimary_participation_pct,2013,2023,99.84,98.42,-1.42,same unit as the indicator,5
+QAT,Qatar,Middle East,preprimary_participation_pct,2013,2023,82.867,80.231,-2.637,same unit as the indicator,6
+BHR,Bahrain,Middle East,preprimary_participation_pct,2013,2023,82.963,75.167,-7.796,same unit as the indicator,7
+IRN,Iran,Middle East,preprimary_participation_pct,2013,2023,34.941,,,same unit as the indicator,
+IRQ,Iraq,Middle East,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+JOR,Jordan,Middle East,preprimary_participation_pct,2013,2023,,67.349,,same unit as the indicator,
+KWT,Kuwait,Middle East,preprimary_participation_pct,2013,2023,86.155,,,same unit as the indicator,
+SAU,Saudi Arabia,Middle East,preprimary_participation_pct,2013,2023,,60.472,,same unit as the indicator,
+ARE,United Arab Emirates,Middle East,preprimary_participation_pct,2013,2023,,99.816,,same unit as the indicator,
+YEM,Yemen,Middle East,preprimary_participation_pct,2013,2023,3.601,,,same unit as the indicator,
+MAR,Morocco,Northern Africa,preprimary_participation_pct,2013,2023,64.001,84.888,20.887,same unit as the indicator,1
+EGY,Egypt,Northern Africa,preprimary_participation_pct,2013,2023,33.177,33.119,-0.058,same unit as the indicator,2
+DZA,Algeria,Northern Africa,preprimary_participation_pct,2013,2023,,66.398,,same unit as the indicator,
+LBY,Libya,Northern Africa,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+SDN,Sudan,Northern Africa,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+TUN,Tunisia,Northern Africa,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+NAM,Namibia,Southern Africa,preprimary_participation_pct,2013,2023,72.463,91.473,19.01,same unit as the indicator,1
+BWA,Botswana,Southern Africa,preprimary_participation_pct,2013,2023,25.758,,,same unit as the indicator,
+SWZ,Eswatini,Southern Africa,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+LSO,Lesotho,Southern Africa,preprimary_participation_pct,2013,2023,39.56,,,same unit as the indicator,
+ZAF,South Africa,Southern Africa,preprimary_participation_pct,2013,2023,,78.78,,same unit as the indicator,
+SLE,Sierra Leone,Western Africa,preprimary_participation_pct,2013,2023,32.467,61.725,29.258,same unit as the indicator,1
+GMB,The Gambia,Western Africa,preprimary_participation_pct,2013,2023,41.194,56.49,15.296,same unit as the indicator,2
+BFA,Burkina Faso,Western Africa,preprimary_participation_pct,2013,2023,9.191,18.573,9.382,same unit as the indicator,3
+SEN,Senegal,Western Africa,preprimary_participation_pct,2013,2023,16.472,22.729,6.258,same unit as the indicator,4
+CIV,Ivory Coast,Western Africa,preprimary_participation_pct,2013,2023,17.591,17.854,0.263,same unit as the indicator,5
+NER,Niger,Western Africa,preprimary_participation_pct,2013,2023,24.195,23.327,-0.868,same unit as the indicator,6
+MLI,Mali,Western Africa,preprimary_participation_pct,2013,2023,40.514,29.037,-11.477,same unit as the indicator,7
+BEN,Benin,Western Africa,preprimary_participation_pct,2013,2023,62.278,,,same unit as the indicator,
+CPV,Cape Verde,Western Africa,preprimary_participation_pct,2013,2023,81.968,,,same unit as the indicator,
+GHA,Ghana,Western Africa,preprimary_participation_pct,2013,2023,82.194,,,same unit as the indicator,
+GIN,Guinea,Western Africa,preprimary_participation_pct,2013,2023,38.495,,,same unit as the indicator,
+GNB,Guinea-Bissau,Western Africa,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+LBR,Liberia,Western Africa,preprimary_participation_pct,2013,2023,85.216,,,same unit as the indicator,
+MRT,Mauritania,Western Africa,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+NGA,Nigeria,Western Africa,preprimary_participation_pct,2013,2023,,57.252,,same unit as the indicator,
+TGO,Togo,Western Africa,preprimary_participation_pct,2013,2023,,,,same unit as the indicator,
+TZA,Tanzania,Eastern Africa,primary_completion_rate,2013,2023,74.193,89.312,15.119,same unit as the indicator,1
+ETH,Ethiopia,Eastern Africa,primary_completion_rate,2013,2023,50.455,55.056,4.601,same unit as the indicator,2
+RWA,Rwanda,Eastern Africa,primary_completion_rate,2013,2023,58.808,59.304,0.497,same unit as the indicator,3
+ZWE,Zimbabwe,Eastern Africa,primary_completion_rate,2013,2023,87.067,85.203,-1.864,same unit as the indicator,4
+COM,Comoros,Eastern Africa,primary_completion_rate,2013,2023,76.14,69.972,-6.167,same unit as the indicator,5
+MDG,Madagascar,Eastern Africa,primary_completion_rate,2013,2023,64.532,58.308,-6.225,same unit as the indicator,6
+MUS,Mauritius,Eastern Africa,primary_completion_rate,2013,2023,96.792,90.17,-6.621,same unit as the indicator,7
+MWI,Malawi,Eastern Africa,primary_completion_rate,2013,2023,77.632,68.363,-9.269,same unit as the indicator,8
+SYC,Seychelles,Eastern Africa,primary_completion_rate,2013,2023,108.96,94.046,-14.914,same unit as the indicator,9
+BDI,Burundi,Eastern Africa,primary_completion_rate,2013,2023,69.102,,,same unit as the indicator,
+DJI,Djibouti,Eastern Africa,primary_completion_rate,2013,2023,,,,same unit as the indicator,
+ERI,Eritrea,Eastern Africa,primary_completion_rate,2013,2023,57.436,,,same unit as the indicator,
+KEN,Kenya,Eastern Africa,primary_completion_rate,2013,2023,,,,same unit as the indicator,
+MOZ,Mozambique,Eastern Africa,primary_completion_rate,2013,2023,51.192,,,same unit as the indicator,
+SOM,Somalia,Eastern Africa,primary_completion_rate,2013,2023,,,,same unit as the indicator,
+SSD,South Sudan,Eastern Africa,primary_completion_rate,2013,2023,,,,same unit as the indicator,
+UGA,Uganda,Eastern Africa,primary_completion_rate,2013,2023,55.791,,,same unit as the indicator,
+ZMB,Zambia,Eastern Africa,primary_completion_rate,2013,2023,81.827,,,same unit as the indicator,
+COD,Democratic Republic of the Congo,Middle Africa,primary_completion_rate,2013,2023,63.929,75.708,11.779,same unit as the indicator,1
+CMR,Cameroon,Middle Africa,primary_completion_rate,2013,2023,75.591,72.216,-3.375,same unit as the indicator,2
+AGO,Angola,Middle Africa,primary_completion_rate,2013,2023,,47.856,,same unit as the indicator,
+CAF,Central African Republic,Middle Africa,primary_completion_rate,2013,2023,38.618,,,same unit as the indicator,
+TCD,Chad,Middle Africa,primary_completion_rate,2013,2023,37.306,,,same unit as the indicator,
+GNQ,Equatorial Guinea,Middle Africa,primary_completion_rate,2013,2023,34.725,,,same unit as the indicator,
+GAB,Gabon,Middle Africa,primary_completion_rate,2013,2023,,,,same unit as the indicator,
+COG,Republic of the Congo,Middle Africa,primary_completion_rate,2013,2023,,71.137,,same unit as the indicator,
+STP,São Tomé and Príncipe,Middle Africa,primary_completion_rate,2013,2023,96.076,,,same unit as the indicator,
+SAU,Saudi Arabia,Middle East,primary_completion_rate,2013,2023,97.627,109.601,11.974,same unit as the indicator,1
+JOR,Jordan,Middle East,primary_completion_rate,2013,2023,89.248,97.171,7.922,same unit as the indicator,2
+IRN,Iran,Middle East,primary_completion_rate,2013,2023,94.454,97.437,2.983,same unit as the indicator,3
+ISR,Israel,Middle East,primary_completion_rate,2013,2023,95.964,96.919,0.955,same unit as the indicator,4
+QAT,Qatar,Middle East,primary_completion_rate,2013,2023,94.792,93.181,-1.611,same unit as the indicator,5
+SYR,Syria,Middle East,primary_completion_rate,2013,2023,63.453,60.128,-3.325,same unit as the indicator,6
+PSE,State of Palestine,Middle East,primary_completion_rate,2013,2023,95.631,91.17,-4.461,same unit as the indicator,7
+LBN,Lebanon,Middle East,primary_completion_rate,2013,2023,73.754,67.267,-6.488,same unit as the indicator,8
+OMN,Oman,Middle East,primary_completion_rate,2013,2023,100.086,89.329,-10.756,same unit as the indicator,9
+BHR,Bahrain,Middle East,primary_completion_rate,2013,2023,104.924,88.562,-16.362,same unit as the indicator,10
+IRQ,Iraq,Middle East,primary_completion_rate,2013,2023,,,,same unit as the indicator,
+KWT,Kuwait,Middle East,primary_completion_rate,2013,2023,97.554,,,same unit as the indicator,
+ARE,United Arab Emirates,Middle East,primary_completion_rate,2013,2023,,99.174,,same unit as the indicator,
+YEM,Yemen,Middle East,primary_completion_rate,2013,2023,59.153,,,same unit as the indicator,
+MAR,Morocco,Northern Africa,primary_completion_rate,2013,2023,93.353,104.762,11.41,same unit as the indicator,1
+EGY,Egypt,Northern Africa,primary_completion_rate,2013,2023,88.785,93.841,5.056,same unit as the indicator,2
+DZA,Algeria,Northern Africa,primary_completion_rate,2013,2023,103.058,97.542,-5.516,same unit as the indicator,3
+LBY,Libya,Northern Africa,primary_completion_rate,2013,2023,,,,same unit as the indicator,
+SDN,Sudan,Northern Africa,primary_completion_rate,2013,2023,54.058,,,same unit as the indicator,
+TUN,Tunisia,Northern Africa,primary_completion_rate,2013,2023,93.555,,,same unit as the indicator,
+SWZ,Eswatini,Southern Africa,primary_completion_rate,2013,2023,83.613,93.608,9.995,same unit as the indicator,1
+NAM,Namibia,Southern Africa,primary_completion_rate,2013,2023,91.446,97.397,5.951,same unit as the indicator,2
+LSO,Lesotho,Southern Africa,primary_completion_rate,2013,2023,81.845,66.958,-14.887,same unit as the indicator,3
+BWA,Botswana,Southern Africa,primary_completion_rate,2013,2023,99.395,,,same unit as the indicator,
+ZAF,South Africa,Southern Africa,primary_completion_rate,2013,2023,,95.333,,same unit as the indicator,
+SLE,Sierra Leone,Western Africa,primary_completion_rate,2013,2023,62.73,100.377,37.647,same unit as the indicator,1
+CIV,Ivory Coast,Western Africa,primary_completion_rate,2013,2023,52.763,75.871,23.108,same unit as the indicator,2
+GMB,The Gambia,Western Africa,primary_completion_rate,2013,2023,61.728,80.2,18.471,same unit as the indicator,3
+TGO,Togo,Western Africa,primary_completion_rate,2013,2023,76.721,87.316,10.595,same unit as the indicator,4
+GHA,Ghana,Western Africa,primary_completion_rate,2013,2023,91.344,95.459,4.115,same unit as the indicator,5
+SEN,Senegal,Western Africa,primary_completion_rate,2013,2023,61.042,61.531,0.489,same unit as the indicator,6
+NER,Niger,Western Africa,primary_completion_rate,2013,2023,46.64,45.796,-0.844,same unit as the indicator,7
+MLI,Mali,Western Africa,primary_completion_rate,2013,2023,50.472,48.428,-2.044,same unit as the indicator,8
+BFA,Burkina Faso,Western Africa,primary_completion_rate,2013,2023,60.849,51.695,-9.155,same unit as the indicator,9
+BEN,Benin,Western Africa,primary_completion_rate,2013,2023,73.831,,,same unit as the indicator,
+CPV,Cape Verde,Western Africa,primary_completion_rate,2013,2023,95.342,,,same unit as the indicator,
+GIN,Guinea,Western Africa,primary_completion_rate,2013,2023,61.438,,,same unit as the indicator,
+GNB,Guinea-Bissau,Western Africa,primary_completion_rate,2013,2023,,,,same unit as the indicator,
+LBR,Liberia,Western Africa,primary_completion_rate,2013,2023,59.893,,,same unit as the indicator,
+MRT,Mauritania,Western Africa,primary_completion_rate,2013,2023,70.863,,,same unit as the indicator,
+NGA,Nigeria,Western Africa,primary_completion_rate,2013,2023,,,,same unit as the indicator,
+RWA,Rwanda,Eastern Africa,secondary_enrolment_gross,2013,2023,30.209,45.125,14.916,same unit as the indicator,1
+MWI,Malawi,Eastern Africa,secondary_enrolment_gross,2013,2023,37.847,36.644,-1.203,same unit as the indicator,2
+MUS,Mauritius,Eastern Africa,secondary_enrolment_gross,2013,2023,93.798,90.419,-3.379,same unit as the indicator,3
+SYC,Seychelles,Eastern Africa,secondary_enrolment_gross,2013,2023,84.697,74.251,-10.446,same unit as the indicator,4
+BDI,Burundi,Eastern Africa,secondary_enrolment_gross,2013,2023,34.212,,,same unit as the indicator,
+COM,Comoros,Eastern Africa,secondary_enrolment_gross,2013,2023,58.999,,,same unit as the indicator,
+DJI,Djibouti,Eastern Africa,secondary_enrolment_gross,2013,2023,,,,same unit as the indicator,
+ERI,Eritrea,Eastern Africa,secondary_enrolment_gross,2013,2023,51.346,,,same unit as the indicator,
+ETH,Ethiopia,Eastern Africa,secondary_enrolment_gross,2013,2023,35.45,,,same unit as the indicator,
+KEN,Kenya,Eastern Africa,secondary_enrolment_gross,2013,2023,,84.308,,same unit as the indicator,
+MDG,Madagascar,Eastern Africa,secondary_enrolment_gross,2013,2023,35.603,,,same unit as the indicator,
+MOZ,Mozambique,Eastern Africa,secondary_enrolment_gross,2013,2023,34.444,,,same unit as the indicator,
+SOM,Somalia,Eastern Africa,secondary_enrolment_gross,2013,2023,,3.348,,same unit as the indicator,
+SSD,South Sudan,Eastern Africa,secondary_enrolment_gross,2013,2023,11.169,,,same unit as the indicator,
+TZA,Tanzania,Eastern Africa,secondary_enrolment_gross,2013,2023,32.386,,,same unit as the indicator,
+UGA,Uganda,Eastern Africa,secondary_enrolment_gross,2013,2023,,,,same unit as the indicator,
+ZMB,Zambia,Eastern Africa,secondary_enrolment_gross,2013,2023,,,,same unit as the indicator,
+ZWE,Zimbabwe,Eastern Africa,secondary_enrolment_gross,2013,2023,52.416,,,same unit as the indicator,
+COD,Democratic Republic of the Congo,Middle Africa,secondary_enrolment_gross,2013,2023,38.514,55.486,16.972,same unit as the indicator,1
+TCD,Chad,Middle Africa,secondary_enrolment_gross,2013,2023,24.533,24.194,-0.338,same unit as the indicator,2
+CMR,Cameroon,Middle Africa,secondary_enrolment_gross,2013,2023,54.901,44.841,-10.06,same unit as the indicator,3
+AGO,Angola,Middle Africa,secondary_enrolment_gross,2013,2023,,51.484,,same unit as the indicator,
+CAF,Central African Republic,Middle Africa,secondary_enrolment_gross,2013,2023,15.201,,,same unit as the indicator,
+GNQ,Equatorial Guinea,Middle Africa,secondary_enrolment_gross,2013,2023,,,,same unit as the indicator,
+GAB,Gabon,Middle Africa,secondary_enrolment_gross,2013,2023,,,,same unit as the indicator,
+COG,Republic of the Congo,Middle Africa,secondary_enrolment_gross,2013,2023,,,,same unit as the indicator,
+STP,São Tomé and Príncipe,Middle Africa,secondary_enrolment_gross,2013,2023,63.305,,,same unit as the indicator,
+SAU,Saudi Arabia,Middle East,secondary_enrolment_gross,2013,2023,93.017,116.411,23.394,same unit as the indicator,1
+JOR,Jordan,Middle East,secondary_enrolment_gross,2013,2023,87.303,91.97,4.667,same unit as the indicator,2
+IRN,Iran,Middle East,secondary_enrolment_gross,2013,2023,81.585,85.147,3.562,same unit as the indicator,3
+QAT,Qatar,Middle East,secondary_enrolment_gross,2013,2023,97.366,100.137,2.77,same unit as the indicator,4
+PSE,State of Palestine,Middle East,secondary_enrolment_gross,2013,2023,87.742,89.121,1.379,same unit as the indicator,5
+ISR,Israel,Middle East,secondary_enrolment_gross,2013,2023,98.767,99.301,0.535,same unit as the indicator,6
+BHR,Bahrain,Middle East,secondary_enrolment_gross,2013,2023,107.61,104.393,-3.218,same unit as the indicator,7
+SYR,Syria,Middle East,secondary_enrolment_gross,2013,2023,47.581,39.467,-8.114,same unit as the indicator,8
+LBN,Lebanon,Middle East,secondary_enrolment_gross,2013,2023,71.223,62.828,-8.395,same unit as the indicator,9
+OMN,Oman,Middle East,secondary_enrolment_gross,2013,2023,109.168,93.543,-15.625,same unit as the indicator,10
+IRQ,Iraq,Middle East,secondary_enrolment_gross,2013,2023,,,,same unit as the indicator,
+KWT,Kuwait,Middle East,secondary_enrolment_gross,2013,2023,95.562,,,same unit as the indicator,
+ARE,United Arab Emirates,Middle East,secondary_enrolment_gross,2013,2023,,101.945,,same unit as the indicator,
+YEM,Yemen,Middle East,secondary_enrolment_gross,2013,2023,42.708,,,same unit as the indicator,
+EGY,Egypt,Northern Africa,secondary_enrolment_gross,2013,2023,73.895,84.475,10.579,same unit as the indicator,1
+DZA,Algeria,Northern Africa,secondary_enrolment_gross,2013,2023,,101.265,,same unit as the indicator,
+LBY,Libya,Northern Africa,secondary_enrolment_gross,2013,2023,,,,same unit as the indicator,
+MAR,Morocco,Northern Africa,secondary_enrolment_gross,2013,2023,,87.735,,same unit as the indicator,
+SDN,Sudan,Northern Africa,secondary_enrolment_gross,2013,2023,40.943,,,same unit as the indicator,
+TUN,Tunisia,Northern Africa,secondary_enrolment_gross,2013,2023,87.236,,,same unit as the indicator,
+ZAF,South Africa,Southern Africa,secondary_enrolment_gross,2013,2023,96.663,104.133,7.471,same unit as the indicator,1
+NAM,Namibia,Southern Africa,secondary_enrolment_gross,2013,2023,76.142,81.617,5.475,same unit as the indicator,2
+BWA,Botswana,Southern Africa,secondary_enrolment_gross,2013,2023,,,,same unit as the indicator,
+SWZ,Eswatini,Southern Africa,secondary_enrolment_gross,2013,2023,70.808,,,same unit as the indicator,
+LSO,Lesotho,Southern Africa,secondary_enrolment_gross,2013,2023,57.759,,,same unit as the indicator,
+SLE,Sierra Leone,Western Africa,secondary_enrolment_gross,2013,2023,39.224,86.908,47.684,same unit as the indicator,1
+GHA,Ghana,Western Africa,secondary_enrolment_gross,2013,2023,68.199,76.767,8.568,same unit as the indicator,2
+NER,Niger,Western Africa,secondary_enrolment_gross,2013,2023,15.96,21.561,5.601,same unit as the indicator,3
+BFA,Burkina Faso,Western Africa,secondary_enrolment_gross,2013,2023,27.601,30.855,3.254,same unit as the indicator,4
+MLI,Mali,Western Africa,secondary_enrolment_gross,2013,2023,39.276,38.939,-0.337,same unit as the indicator,5
+SEN,Senegal,Western Africa,secondary_enrolment_gross,2013,2023,49.078,44.067,-5.01,same unit as the indicator,6
+NGA,Nigeria,Western Africa,secondary_enrolment_gross,2013,2023,52.797,46.893,-5.904,same unit as the indicator,7
+BEN,Benin,Western Africa,secondary_enrolment_gross,2013,2023,52.038,,,same unit as the indicator,
+CPV,Cape Verde,Western Africa,secondary_enrolment_gross,2013,2023,94.753,,,same unit as the indicator,
+GIN,Guinea,Western Africa,secondary_enrolment_gross,2013,2023,37.716,,,same unit as the indicator,
+GNB,Guinea-Bissau,Western Africa,secondary_enrolment_gross,2013,2023,,,,same unit as the indicator,
+CIV,Ivory Coast,Western Africa,secondary_enrolment_gross,2013,2023,,63.961,,same unit as the indicator,
+LBR,Liberia,Western Africa,secondary_enrolment_gross,2013,2023,39.062,,,same unit as the indicator,
+MRT,Mauritania,Western Africa,secondary_enrolment_gross,2013,2023,30.262,,,same unit as the indicator,
+GMB,The Gambia,Western Africa,secondary_enrolment_gross,2013,2023,,,,same unit as the indicator,
+TGO,Togo,Western Africa,secondary_enrolment_gross,2013,2023,,63.419,,same unit as the indicator,
+SOM,Somalia,Eastern Africa,under5_mortality,2013,2023,143.219,104.29,-38.929,same unit as the indicator,1
+BDI,Burundi,Eastern Africa,under5_mortality,2013,2023,74.886,48.684,-26.203,same unit as the indicator,2
+MOZ,Mozambique,Eastern Africa,under5_mortality,2013,2023,82.9,61.651,-21.249,same unit as the indicator,3
+TZA,Tanzania,Eastern Africa,under5_mortality,2013,2023,59.031,38.487,-20.545,same unit as the indicator,4
+ETH,Ethiopia,Eastern Africa,under5_mortality,2013,2023,71.196,51.488,-19.708,same unit as the indicator,5
+DJI,Djibouti,Eastern Africa,under5_mortality,2013,2023,69.205,50.506,-18.699,same unit as the indicator,6
+ZMB,Zambia,Eastern Africa,under5_mortality,2013,2023,65.984,49.134,-16.85,same unit as the indicator,7
+ERI,Eritrea,Eastern Africa,under5_mortality,2013,2023,49.683,35.412,-14.271,same unit as the indicator,8
+UGA,Uganda,Eastern Africa,under5_mortality,2013,2023,62.846,49.376,-13.47,same unit as the indicator,9
+MWI,Malawi,Eastern Africa,under5_mortality,2013,2023,62.859,49.635,-13.224,same unit as the indicator,10
+RWA,Rwanda,Eastern Africa,under5_mortality,2013,2023,51.419,38.809,-12.61,same unit as the indicator,11
+COM,Comoros,Eastern Africa,under5_mortality,2013,2023,51.213,40.186,-11.027,same unit as the indicator,12
+KEN,Kenya,Eastern Africa,under5_mortality,2013,2023,49.442,39.625,-9.817,same unit as the indicator,13
+MDG,Madagascar,Eastern Africa,under5_mortality,2013,2023,66.361,63.63,-2.731,same unit as the indicator,14
+SSD,South Sudan,Eastern Africa,under5_mortality,2013,2023,97.179,96.711,-0.468,same unit as the indicator,15
+SYC,Seychelles,Eastern Africa,under5_mortality,2013,2023,14.379,14.263,-0.116,same unit as the indicator,16
+MUS,Mauritius,Eastern Africa,under5_mortality,2013,2023,14.941,15.392,0.451,same unit as the indicator,17
+ZWE,Zimbabwe,Eastern Africa,under5_mortality,2013,2023,62.634,64.198,1.564,same unit as the indicator,18
+CAF,Central African Republic,Middle Africa,under5_mortality,2013,2023,134.211,92.606,-41.606,same unit as the indicator,1
+TCD,Chad,Middle Africa,under5_mortality,2013,2023,135.788,100.581,-35.207,same unit as the indicator,2
+CMR,Cameroon,Middle Africa,under5_mortality,2013,2023,96.457,66.976,-29.481,same unit as the indicator,3
+GNQ,Equatorial Guinea,Middle Africa,under5_mortality,2013,2023,98.572,70.443,-28.129,same unit as the indicator,4
+AGO,Angola,Middle Africa,under5_mortality,2013,2023,67.905,50.513,-17.392,same unit as the indicator,5
+COG,Republic of the Congo,Middle Africa,under5_mortality,2013,2023,56.185,40.296,-15.889,same unit as the indicator,6
+STP,São Tomé and Príncipe,Middle Africa,under5_mortality,2013,2023,27.894,14.096,-13.798,same unit as the indicator,7
+GAB,Gabon,Middle Africa,under5_mortality,2013,2023,47.325,33.782,-13.543,same unit as the indicator,8
+COD,Democratic Republic of the Congo,Middle Africa,under5_mortality,2013,2023,94.061,91.314,-2.746,same unit as the indicator,9
+SYR,Syria,Middle East,under5_mortality,2013,2023,36.872,20.115,-16.757,same unit as the indicator,1
+YEM,Yemen,Middle East,under5_mortality,2013,2023,49.645,39.485,-10.16,same unit as the indicator,2
+IRQ,Iraq,Middle East,under5_mortality,2013,2023,31.32,22.53,-8.79,same unit as the indicator,3
+IRN,Iran,Middle East,under5_mortality,2013,2023,16.786,11.692,-5.093,same unit as the indicator,4
+JOR,Jordan,Middle East,under5_mortality,2013,2023,17.418,13.325,-4.093,same unit as the indicator,5
+SAU,Saudi Arabia,Middle East,under5_mortality,2013,2023,10.14,6.18,-3.96,same unit as the indicator,6
+ARE,United Arab Emirates,Middle East,under5_mortality,2013,2023,8.167,5.033,-3.135,same unit as the indicator,7
+QAT,Qatar,Middle East,under5_mortality,2013,2023,8.392,5.967,-2.425,same unit as the indicator,8
+KWT,Kuwait,Middle East,under5_mortality,2013,2023,9.607,8.353,-1.254,same unit as the indicator,9
+OMN,Oman,Middle East,under5_mortality,2013,2023,11.294,10.387,-0.907,same unit as the indicator,10
+ISR,Israel,Middle East,under5_mortality,2013,2023,4.141,3.384,-0.758,same unit as the indicator,11
+BHR,Bahrain,Middle East,under5_mortality,2013,2023,7.885,8.6,0.715,same unit as the indicator,12
+LBN,Lebanon,Middle East,under5_mortality,2013,2023,12.692,16.987,4.294,same unit as the indicator,13
+PSE,State of Palestine,Middle East,under5_mortality,2013,2023,19.602,41.929,22.327,same unit as the indicator,14
+MAR,Morocco,Northern Africa,under5_mortality,2013,2023,25.951,16.318,-9.633,same unit as the indicator,1
+TUN,Tunisia,Northern Africa,under5_mortality,2013,2023,18.328,12.908,-5.421,same unit as the indicator,2
+EGY,Egypt,Northern Africa,under5_mortality,2013,2023,27.793,22.93,-4.863,same unit as the indicator,3
+SDN,Sudan,Northern Africa,under5_mortality,2013,2023,67.35,63.088,-4.262,same unit as the indicator,4
+DZA,Algeria,Northern Africa,under5_mortality,2013,2023,25.948,21.979,-3.969,same unit as the indicator,5
+LBY,Libya,Northern Africa,under5_mortality,2013,2023,14.39,31.698,17.308,same unit as the indicator,6
+LSO,Lesotho,Southern Africa,under5_mortality,2013,2023,79.264,61.312,-17.952,same unit as the indicator,1
+BWA,Botswana,Southern Africa,under5_mortality,2013,2023,50.3,34.571,-15.729,same unit as the indicator,2
+SWZ,Eswatini,Southern Africa,under5_mortality,2013,2023,59.664,46.214,-13.45,same unit as the indicator,3
+NAM,Namibia,Southern Africa,under5_mortality,2013,2023,50.795,41.069,-9.726,same unit as the indicator,4
+ZAF,South Africa,Southern Africa,under5_mortality,2013,2023,41.391,34.758,-6.633,same unit as the indicator,5
+SLE,Sierra Leone,Western Africa,under5_mortality,2013,2023,137.925,93.772,-44.153,same unit as the indicator,1
+MLI,Mali,Western Africa,under5_mortality,2013,2023,119.084,76.209,-42.876,same unit as the indicator,2
+BFA,Burkina Faso,Western Africa,under5_mortality,2013,2023,108.196,77.359,-30.837,same unit as the indicator,3
+GNB,Guinea-Bissau,Western Africa,under5_mortality,2013,2023,99.112,69.696,-29.416,same unit as the indicator,4
+CIV,Ivory Coast,Western Africa,under5_mortality,2013,2023,91.997,66.543,-25.454,same unit as the indicator,5
+BEN,Benin,Western Africa,under5_mortality,2013,2023,100.63,77.183,-23.448,same unit as the indicator,6
+TGO,Togo,Western Africa,under5_mortality,2013,2023,80.209,58.069,-22.14,same unit as the indicator,7
+GIN,Guinea,Western Africa,under5_mortality,2013,2023,116.554,94.95,-21.604,same unit as the indicator,8
+GHA,Ghana,Western Africa,under5_mortality,2013,2023,57.491,37.186,-20.306,same unit as the indicator,9
+GMB,The Gambia,Western Africa,under5_mortality,2013,2023,64.032,43.842,-20.19,same unit as the indicator,10
+SEN,Senegal,Western Africa,under5_mortality,2013,2023,55.493,38.242,-17.251,same unit as the indicator,11
+NER,Niger,Western Africa,under5_mortality,2013,2023,128.339,113.468,-14.871,same unit as the indicator,12
+MRT,Mauritania,Western Africa,under5_mortality,2013,2023,52.09,38.133,-13.956,same unit as the indicator,13
+CPV,Cape Verde,Western Africa,under5_mortality,2013,2023,22.608,11.597,-11.011,same unit as the indicator,14
+LBR,Liberia,Western Africa,under5_mortality,2013,2023,96.997,87.294,-9.703,same unit as the indicator,15
+NGA,Nigeria,Western Africa,under5_mortality,2013,2023,119.933,116.816,-3.116,same unit as the indicator,16
