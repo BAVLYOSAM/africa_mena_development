@@ -1,8 +1,7 @@
 __pycache__/
-*.pyc
 .ipynb_checkpoints/
-data/interim/_state/
-data/raw_sample/
-tests/output/
+.pytest_cache/
 .venv/
-data/interim/*.csv
+*.part
+# ~270 MB: above GitHub's 100 MB per-file limit. Its link and sha256 are in MANIFEST.csv
+data/raw/worldbank/*.zip
