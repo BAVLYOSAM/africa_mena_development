@@ -1,0 +1,681 @@
+iso3,country,source,indicator,years_with_data,years_missing,longest_gap_years,no_data_at_all
+AGO,Angola,World Bank,income_per_person,20,0,0,False
+AGO,Angola,World Bank,life_expectancy,19,1,1,False
+AGO,Angola,World Bank,internet_users_pct,19,1,1,False
+AGO,Angola,World Bank,primary_completion_rate,6,14,9,False
+AGO,Angola,World Bank,secondary_enrolment_gross,7,13,4,False
+AGO,Angola,UN,preprimary_participation_pct,6,14,6,False
+AGO,Angola,UN,under5_mortality,19,1,1,False
+AGO,Angola,UN,extreme_poverty_pct,2,18,9,False
+AGO,Angola,UN,internet_users_pct_un,19,1,1,False
+ARE,United Arab Emirates,World Bank,income_per_person,19,1,1,False
+ARE,United Arab Emirates,World Bank,life_expectancy,19,1,1,False
+ARE,United Arab Emirates,World Bank,internet_users_pct,19,1,1,False
+ARE,United Arab Emirates,World Bank,primary_completion_rate,7,13,11,False
+ARE,United Arab Emirates,World Bank,secondary_enrolment_gross,7,13,12,False
+ARE,United Arab Emirates,UN,preprimary_participation_pct,8,12,11,False
+ARE,United Arab Emirates,UN,under5_mortality,19,1,1,False
+ARE,United Arab Emirates,UN,extreme_poverty_pct,2,18,7,False
+ARE,United Arab Emirates,UN,internet_users_pct_un,19,1,1,False
+BDI,Burundi,World Bank,income_per_person,20,0,0,False
+BDI,Burundi,World Bank,life_expectancy,19,1,1,False
+BDI,Burundi,World Bank,internet_users_pct,19,1,1,False
+BDI,Burundi,World Bank,primary_completion_rate,14,6,5,False
+BDI,Burundi,World Bank,secondary_enrolment_gross,15,5,4,False
+BDI,Burundi,UN,preprimary_participation_pct,13,7,4,False
+BDI,Burundi,UN,under5_mortality,19,1,1,False
+BDI,Burundi,UN,extreme_poverty_pct,3,17,6,False
+BDI,Burundi,UN,internet_users_pct_un,19,1,1,False
+BEN,Benin,World Bank,income_per_person,20,0,0,False
+BEN,Benin,World Bank,life_expectancy,19,1,1,False
+BEN,Benin,World Bank,internet_users_pct,19,1,1,False
+BEN,Benin,World Bank,primary_completion_rate,12,8,3,False
+BEN,Benin,World Bank,secondary_enrolment_gross,8,12,5,False
+BEN,Benin,UN,preprimary_participation_pct,4,16,7,False
+BEN,Benin,UN,under5_mortality,19,1,1,False
+BEN,Benin,UN,extreme_poverty_pct,4,16,5,False
+BEN,Benin,UN,internet_users_pct_un,19,1,1,False
+BFA,Burkina Faso,World Bank,income_per_person,20,0,0,False
+BFA,Burkina Faso,World Bank,life_expectancy,19,1,1,False
+BFA,Burkina Faso,World Bank,internet_users_pct,19,1,1,False
+BFA,Burkina Faso,World Bank,primary_completion_rate,18,2,1,False
+BFA,Burkina Faso,World Bank,secondary_enrolment_gross,19,1,1,False
+BFA,Burkina Faso,UN,preprimary_participation_pct,14,6,3,False
+BFA,Burkina Faso,UN,under5_mortality,19,1,1,False
+BFA,Burkina Faso,UN,extreme_poverty_pct,4,16,4,False
+BFA,Burkina Faso,UN,internet_users_pct_un,19,1,1,False
+BHR,Bahrain,World Bank,income_per_person,20,0,0,False
+BHR,Bahrain,World Bank,life_expectancy,19,1,1,False
+BHR,Bahrain,World Bank,internet_users_pct,19,1,1,False
+BHR,Bahrain,World Bank,primary_completion_rate,12,8,5,False
+BHR,Bahrain,World Bank,secondary_enrolment_gross,16,4,2,False
+BHR,Bahrain,UN,preprimary_participation_pct,12,8,4,False
+BHR,Bahrain,UN,under5_mortality,19,1,1,False
+BHR,Bahrain,UN,extreme_poverty_pct,0,20,20,True
+BHR,Bahrain,UN,internet_users_pct_un,19,1,1,False
+BWA,Botswana,World Bank,income_per_person,20,0,0,False
+BWA,Botswana,World Bank,life_expectancy,19,1,1,False
+BWA,Botswana,World Bank,internet_users_pct,18,2,1,False
+BWA,Botswana,World Bank,primary_completion_rate,7,13,8,False
+BWA,Botswana,World Bank,secondary_enrolment_gross,4,16,12,False
+BWA,Botswana,UN,preprimary_participation_pct,8,12,7,False
+BWA,Botswana,UN,under5_mortality,19,1,1,False
+BWA,Botswana,UN,extreme_poverty_pct,2,18,10,False
+BWA,Botswana,UN,internet_users_pct_un,18,2,1,False
+CAF,Central African Republic,World Bank,income_per_person,20,0,0,False
+CAF,Central African Republic,World Bank,life_expectancy,19,1,1,False
+CAF,Central African Republic,World Bank,internet_users_pct,17,3,2,False
+CAF,Central African Republic,World Bank,primary_completion_rate,7,13,9,False
+CAF,Central African Republic,World Bank,secondary_enrolment_gross,5,15,8,False
+CAF,Central African Republic,UN,preprimary_participation_pct,3,17,14,False
+CAF,Central African Republic,UN,under5_mortality,19,1,1,False
+CAF,Central African Republic,UN,extreme_poverty_pct,2,18,12,False
+CAF,Central African Republic,UN,internet_users_pct_un,17,3,2,False
+CIV,Ivory Coast,World Bank,income_per_person,20,0,0,False
+CIV,Ivory Coast,World Bank,life_expectancy,19,1,1,False
+CIV,Ivory Coast,World Bank,internet_users_pct,19,1,1,False
+CIV,Ivory Coast,World Bank,primary_completion_rate,17,3,1,False
+CIV,Ivory Coast,World Bank,secondary_enrolment_gross,11,9,8,False
+CIV,Ivory Coast,UN,preprimary_participation_pct,12,8,3,False
+CIV,Ivory Coast,UN,under5_mortality,19,1,1,False
+CIV,Ivory Coast,UN,extreme_poverty_pct,4,16,6,False
+CIV,Ivory Coast,UN,internet_users_pct_un,19,1,1,False
+CMR,Cameroon,World Bank,income_per_person,20,0,0,False
+CMR,Cameroon,World Bank,life_expectancy,19,1,1,False
+CMR,Cameroon,World Bank,internet_users_pct,19,1,1,False
+CMR,Cameroon,World Bank,primary_completion_rate,17,3,1,False
+CMR,Cameroon,World Bank,secondary_enrolment_gross,13,7,4,False
+CMR,Cameroon,UN,preprimary_participation_pct,13,7,2,False
+CMR,Cameroon,UN,under5_mortality,19,1,1,False
+CMR,Cameroon,UN,extreme_poverty_pct,3,17,6,False
+CMR,Cameroon,UN,internet_users_pct_un,19,1,1,False
+COD,Democratic Republic of the Congo,World Bank,income_per_person,20,0,0,False
+COD,Democratic Republic of the Congo,World Bank,life_expectancy,19,1,1,False
+COD,Democratic Republic of the Congo,World Bank,internet_users_pct,18,2,1,False
+COD,Democratic Republic of the Congo,World Bank,primary_completion_rate,11,9,4,False
+COD,Democratic Republic of the Congo,World Bank,secondary_enrolment_gross,11,9,5,False
+COD,Democratic Republic of the Congo,UN,preprimary_participation_pct,0,20,20,True
+COD,Democratic Republic of the Congo,UN,under5_mortality,19,1,1,False
+COD,Democratic Republic of the Congo,UN,extreme_poverty_pct,2,18,7,False
+COD,Democratic Republic of the Congo,UN,internet_users_pct_un,18,2,1,False
+COG,Republic of the Congo,World Bank,income_per_person,20,0,0,False
+COG,Republic of the Congo,World Bank,life_expectancy,19,1,1,False
+COG,Republic of the Congo,World Bank,internet_users_pct,19,1,1,False
+COG,Republic of the Congo,World Bank,primary_completion_rate,8,12,10,False
+COG,Republic of the Congo,World Bank,secondary_enrolment_gross,1,19,13,False
+COG,Republic of the Congo,UN,preprimary_participation_pct,3,17,13,False
+COG,Republic of the Congo,UN,under5_mortality,19,1,1,False
+COG,Republic of the Congo,UN,extreme_poverty_pct,1,19,14,False
+COG,Republic of the Congo,UN,internet_users_pct_un,19,1,1,False
+COM,Comoros,World Bank,income_per_person,20,0,0,False
+COM,Comoros,World Bank,life_expectancy,19,1,1,False
+COM,Comoros,World Bank,internet_users_pct,18,2,1,False
+COM,Comoros,World Bank,primary_completion_rate,8,12,4,False
+COM,Comoros,World Bank,secondary_enrolment_gross,5,15,7,False
+COM,Comoros,UN,preprimary_participation_pct,6,14,7,False
+COM,Comoros,UN,under5_mortality,19,1,1,False
+COM,Comoros,UN,extreme_poverty_pct,3,17,8,False
+COM,Comoros,UN,internet_users_pct_un,18,2,1,False
+CPV,Cape Verde,World Bank,income_per_person,20,0,0,False
+CPV,Cape Verde,World Bank,life_expectancy,19,1,1,False
+CPV,Cape Verde,World Bank,internet_users_pct,19,1,1,False
+CPV,Cape Verde,World Bank,primary_completion_rate,17,3,3,False
+CPV,Cape Verde,World Bank,secondary_enrolment_gross,17,3,3,False
+CPV,Cape Verde,UN,preprimary_participation_pct,16,4,3,False
+CPV,Cape Verde,UN,under5_mortality,19,1,1,False
+CPV,Cape Verde,UN,extreme_poverty_pct,2,18,10,False
+CPV,Cape Verde,UN,internet_users_pct_un,19,1,1,False
+DJI,Djibouti,World Bank,income_per_person,13,7,7,False
+DJI,Djibouti,World Bank,life_expectancy,19,1,1,False
+DJI,Djibouti,World Bank,internet_users_pct,19,1,1,False
+DJI,Djibouti,World Bank,primary_completion_rate,0,20,20,True
+DJI,Djibouti,World Bank,secondary_enrolment_gross,0,20,20,True
+DJI,Djibouti,UN,preprimary_participation_pct,0,20,20,True
+DJI,Djibouti,UN,under5_mortality,19,1,1,False
+DJI,Djibouti,UN,extreme_poverty_pct,3,17,8,False
+DJI,Djibouti,UN,internet_users_pct_un,19,1,1,False
+DZA,Algeria,World Bank,income_per_person,20,0,0,False
+DZA,Algeria,World Bank,life_expectancy,19,1,1,False
+DZA,Algeria,World Bank,internet_users_pct,19,1,1,False
+DZA,Algeria,World Bank,primary_completion_rate,20,0,0,False
+DZA,Algeria,World Bank,secondary_enrolment_gross,9,11,10,False
+DZA,Algeria,UN,preprimary_participation_pct,10,10,9,False
+DZA,Algeria,UN,under5_mortality,19,1,1,False
+DZA,Algeria,UN,extreme_poverty_pct,1,19,14,False
+DZA,Algeria,UN,internet_users_pct_un,19,1,1,False
+EGY,Egypt,World Bank,income_per_person,20,0,0,False
+EGY,Egypt,World Bank,life_expectancy,19,1,1,False
+EGY,Egypt,World Bank,internet_users_pct,19,1,1,False
+EGY,Egypt,World Bank,primary_completion_rate,13,7,2,False
+EGY,Egypt,World Bank,secondary_enrolment_gross,14,6,3,False
+EGY,Egypt,UN,preprimary_participation_pct,14,6,1,False
+EGY,Egypt,UN,under5_mortality,19,1,1,False
+EGY,Egypt,UN,extreme_poverty_pct,7,13,4,False
+EGY,Egypt,UN,internet_users_pct_un,19,1,1,False
+ERI,Eritrea,World Bank,income_per_person,0,20,20,True
+ERI,Eritrea,World Bank,life_expectancy,19,1,1,False
+ERI,Eritrea,World Bank,internet_users_pct,14,6,5,False
+ERI,Eritrea,World Bank,primary_completion_rate,12,8,3,False
+ERI,Eritrea,World Bank,secondary_enrolment_gross,13,7,3,False
+ERI,Eritrea,UN,preprimary_participation_pct,13,7,3,False
+ERI,Eritrea,UN,under5_mortality,19,1,1,False
+ERI,Eritrea,UN,extreme_poverty_pct,0,20,20,True
+ERI,Eritrea,UN,internet_users_pct_un,14,6,5,False
+ETH,Ethiopia,World Bank,income_per_person,20,0,0,False
+ETH,Ethiopia,World Bank,life_expectancy,19,1,1,False
+ETH,Ethiopia,World Bank,internet_users_pct,19,1,1,False
+ETH,Ethiopia,World Bank,primary_completion_rate,13,7,4,False
+ETH,Ethiopia,World Bank,secondary_enrolment_gross,8,12,10,False
+ETH,Ethiopia,UN,preprimary_participation_pct,6,14,6,False
+ETH,Ethiopia,UN,under5_mortality,19,1,1,False
+ETH,Ethiopia,UN,extreme_poverty_pct,3,17,5,False
+ETH,Ethiopia,UN,internet_users_pct_un,19,1,1,False
+GAB,Gabon,World Bank,income_per_person,20,0,0,False
+GAB,Gabon,World Bank,life_expectancy,19,1,1,False
+GAB,Gabon,World Bank,internet_users_pct,19,1,1,False
+GAB,Gabon,World Bank,primary_completion_rate,0,20,20,True
+GAB,Gabon,World Bank,secondary_enrolment_gross,1,19,13,False
+GAB,Gabon,UN,preprimary_participation_pct,1,19,13,False
+GAB,Gabon,UN,under5_mortality,19,1,1,False
+GAB,Gabon,UN,extreme_poverty_pct,1,19,11,False
+GAB,Gabon,UN,internet_users_pct_un,19,1,1,False
+GHA,Ghana,World Bank,income_per_person,20,0,0,False
+GHA,Ghana,World Bank,life_expectancy,19,1,1,False
+GHA,Ghana,World Bank,internet_users_pct,19,1,1,False
+GHA,Ghana,World Bank,primary_completion_rate,14,6,2,False
+GHA,Ghana,World Bank,secondary_enrolment_gross,17,3,1,False
+GHA,Ghana,UN,preprimary_participation_pct,14,6,4,False
+GHA,Ghana,UN,under5_mortality,19,1,1,False
+GHA,Ghana,UN,extreme_poverty_pct,2,18,9,False
+GHA,Ghana,UN,internet_users_pct_un,19,1,1,False
+GIN,Guinea,World Bank,income_per_person,20,0,0,False
+GIN,Guinea,World Bank,life_expectancy,19,1,1,False
+GIN,Guinea,World Bank,internet_users_pct,19,1,1,False
+GIN,Guinea,World Bank,primary_completion_rate,10,10,5,False
+GIN,Guinea,World Bank,secondary_enrolment_gross,5,15,11,False
+GIN,Guinea,UN,preprimary_participation_pct,10,10,5,False
+GIN,Guinea,UN,under5_mortality,19,1,1,False
+GIN,Guinea,UN,extreme_poverty_pct,3,17,7,False
+GIN,Guinea,UN,internet_users_pct_un,19,1,1,False
+GMB,The Gambia,World Bank,income_per_person,20,0,0,False
+GMB,The Gambia,World Bank,life_expectancy,19,1,1,False
+GMB,The Gambia,World Bank,internet_users_pct,19,1,1,False
+GMB,The Gambia,World Bank,primary_completion_rate,18,2,1,False
+GMB,The Gambia,World Bank,secondary_enrolment_gross,4,16,10,False
+GMB,The Gambia,UN,preprimary_participation_pct,15,5,2,False
+GMB,The Gambia,UN,under5_mortality,19,1,1,False
+GMB,The Gambia,UN,extreme_poverty_pct,3,17,5,False
+GMB,The Gambia,UN,internet_users_pct_un,19,1,1,False
+GNB,Guinea-Bissau,World Bank,income_per_person,20,0,0,False
+GNB,Guinea-Bissau,World Bank,life_expectancy,19,1,1,False
+GNB,Guinea-Bissau,World Bank,internet_users_pct,19,1,1,False
+GNB,Guinea-Bissau,World Bank,primary_completion_rate,1,19,15,False
+GNB,Guinea-Bissau,World Bank,secondary_enrolment_gross,1,19,19,False
+GNB,Guinea-Bissau,UN,preprimary_participation_pct,1,19,15,False
+GNB,Guinea-Bissau,UN,under5_mortality,19,1,1,False
+GNB,Guinea-Bissau,UN,extreme_poverty_pct,3,17,7,False
+GNB,Guinea-Bissau,UN,internet_users_pct_un,19,1,1,False
+GNQ,Equatorial Guinea,World Bank,income_per_person,20,0,0,False
+GNQ,Equatorial Guinea,World Bank,life_expectancy,19,1,1,False
+GNQ,Equatorial Guinea,World Bank,internet_users_pct,19,1,1,False
+GNQ,Equatorial Guinea,World Bank,primary_completion_rate,6,14,10,False
+GNQ,Equatorial Guinea,World Bank,secondary_enrolment_gross,0,20,20,True
+GNQ,Equatorial Guinea,UN,preprimary_participation_pct,3,17,10,False
+GNQ,Equatorial Guinea,UN,under5_mortality,19,1,1,False
+GNQ,Equatorial Guinea,UN,extreme_poverty_pct,1,19,16,False
+GNQ,Equatorial Guinea,UN,internet_users_pct_un,19,1,1,False
+IRN,Iran,World Bank,income_per_person,20,0,0,False
+IRN,Iran,World Bank,life_expectancy,19,1,1,False
+IRN,Iran,World Bank,internet_users_pct,19,1,1,False
+IRN,Iran,World Bank,primary_completion_rate,14,6,2,False
+IRN,Iran,World Bank,secondary_enrolment_gross,15,5,2,False
+IRN,Iran,UN,preprimary_participation_pct,6,14,7,False
+IRN,Iran,UN,under5_mortality,19,1,1,False
+IRN,Iran,UN,extreme_poverty_pct,15,5,2,False
+IRN,Iran,UN,internet_users_pct_un,19,1,1,False
+IRQ,Iraq,World Bank,income_per_person,20,0,0,False
+IRQ,Iraq,World Bank,life_expectancy,19,1,1,False
+IRQ,Iraq,World Bank,internet_users_pct,19,1,1,False
+IRQ,Iraq,World Bank,primary_completion_rate,1,19,18,False
+IRQ,Iraq,World Bank,secondary_enrolment_gross,1,19,18,False
+IRQ,Iraq,UN,preprimary_participation_pct,1,19,18,False
+IRQ,Iraq,UN,under5_mortality,19,1,1,False
+IRQ,Iraq,UN,extreme_poverty_pct,3,17,10,False
+IRQ,Iraq,UN,internet_users_pct_un,19,1,1,False
+ISR,Israel,World Bank,income_per_person,20,0,0,False
+ISR,Israel,World Bank,life_expectancy,19,1,1,False
+ISR,Israel,World Bank,internet_users_pct,19,1,1,False
+ISR,Israel,World Bank,primary_completion_rate,19,1,1,False
+ISR,Israel,World Bank,secondary_enrolment_gross,19,1,1,False
+ISR,Israel,UN,preprimary_participation_pct,19,1,1,False
+ISR,Israel,UN,under5_mortality,19,1,1,False
+ISR,Israel,UN,extreme_poverty_pct,17,3,3,False
+ISR,Israel,UN,internet_users_pct_un,19,1,1,False
+JOR,Jordan,World Bank,income_per_person,20,0,0,False
+JOR,Jordan,World Bank,life_expectancy,19,1,1,False
+JOR,Jordan,World Bank,internet_users_pct,19,1,1,False
+JOR,Jordan,World Bank,primary_completion_rate,15,5,2,False
+JOR,Jordan,World Bank,secondary_enrolment_gross,16,4,2,False
+JOR,Jordan,UN,preprimary_participation_pct,13,7,4,False
+JOR,Jordan,UN,under5_mortality,19,1,1,False
+JOR,Jordan,UN,extreme_poverty_pct,3,17,15,False
+JOR,Jordan,UN,internet_users_pct_un,19,1,1,False
+KEN,Kenya,World Bank,income_per_person,20,0,0,False
+KEN,Kenya,World Bank,life_expectancy,19,1,1,False
+KEN,Kenya,World Bank,internet_users_pct,19,1,1,False
+KEN,Kenya,World Bank,primary_completion_rate,3,17,9,False
+KEN,Kenya,World Bank,secondary_enrolment_gross,9,11,5,False
+KEN,Kenya,UN,preprimary_participation_pct,5,15,13,False
+KEN,Kenya,UN,under5_mortality,19,1,1,False
+KEN,Kenya,UN,extreme_poverty_pct,4,16,9,False
+KEN,Kenya,UN,internet_users_pct_un,19,1,1,False
+KWT,Kuwait,World Bank,income_per_person,20,0,0,False
+KWT,Kuwait,World Bank,life_expectancy,19,1,1,False
+KWT,Kuwait,World Bank,internet_users_pct,20,0,0,False
+KWT,Kuwait,World Bank,primary_completion_rate,11,9,4,False
+KWT,Kuwait,World Bank,secondary_enrolment_gross,10,10,10,False
+KWT,Kuwait,UN,preprimary_participation_pct,12,8,4,False
+KWT,Kuwait,UN,under5_mortality,19,1,1,False
+KWT,Kuwait,UN,extreme_poverty_pct,0,20,20,True
+KWT,Kuwait,UN,internet_users_pct_un,20,0,0,False
+LBN,Lebanon,World Bank,income_per_person,19,1,1,False
+LBN,Lebanon,World Bank,life_expectancy,19,1,1,False
+LBN,Lebanon,World Bank,internet_users_pct,19,1,1,False
+LBN,Lebanon,World Bank,primary_completion_rate,18,2,2,False
+LBN,Lebanon,World Bank,secondary_enrolment_gross,19,1,1,False
+LBN,Lebanon,UN,preprimary_participation_pct,19,1,1,False
+LBN,Lebanon,UN,under5_mortality,19,1,1,False
+LBN,Lebanon,UN,extreme_poverty_pct,2,18,10,False
+LBN,Lebanon,UN,internet_users_pct_un,19,1,1,False
+LBR,Liberia,World Bank,income_per_person,20,0,0,False
+LBR,Liberia,World Bank,life_expectancy,19,1,1,False
+LBR,Liberia,World Bank,internet_users_pct,19,1,1,False
+LBR,Liberia,World Bank,primary_completion_rate,9,11,3,False
+LBR,Liberia,World Bank,secondary_enrolment_gross,4,16,5,False
+LBR,Liberia,UN,preprimary_participation_pct,8,12,5,False
+LBR,Liberia,UN,under5_mortality,19,1,1,False
+LBR,Liberia,UN,extreme_poverty_pct,3,17,9,False
+LBR,Liberia,UN,internet_users_pct_un,19,1,1,False
+LBY,Libya,World Bank,income_per_person,20,0,0,False
+LBY,Libya,World Bank,life_expectancy,19,1,1,False
+LBY,Libya,World Bank,internet_users_pct,19,1,1,False
+LBY,Libya,World Bank,primary_completion_rate,0,20,20,True
+LBY,Libya,World Bank,secondary_enrolment_gross,1,19,19,False
+LBY,Libya,UN,preprimary_participation_pct,0,20,20,True
+LBY,Libya,UN,under5_mortality,19,1,1,False
+LBY,Libya,UN,extreme_poverty_pct,0,20,20,True
+LBY,Libya,UN,internet_users_pct_un,19,1,1,False
+LSO,Lesotho,World Bank,income_per_person,20,0,0,False
+LSO,Lesotho,World Bank,life_expectancy,19,1,1,False
+LSO,Lesotho,World Bank,internet_users_pct,19,1,1,False
+LSO,Lesotho,World Bank,primary_completion_rate,17,3,2,False
+LSO,Lesotho,World Bank,secondary_enrolment_gross,12,8,8,False
+LSO,Lesotho,UN,preprimary_participation_pct,8,12,7,False
+LSO,Lesotho,UN,under5_mortality,19,1,1,False
+LSO,Lesotho,UN,extreme_poverty_pct,1,19,11,False
+LSO,Lesotho,UN,internet_users_pct_un,19,1,1,False
+MAR,Morocco,World Bank,income_per_person,20,0,0,False
+MAR,Morocco,World Bank,life_expectancy,19,1,1,False
+MAR,Morocco,World Bank,internet_users_pct,19,1,1,False
+MAR,Morocco,World Bank,primary_completion_rate,19,1,1,False
+MAR,Morocco,World Bank,secondary_enrolment_gross,15,5,4,False
+MAR,Morocco,UN,preprimary_participation_pct,18,2,1,False
+MAR,Morocco,UN,under5_mortality,19,1,1,False
+MAR,Morocco,UN,extreme_poverty_pct,2,18,12,False
+MAR,Morocco,UN,internet_users_pct_un,19,1,1,False
+MDG,Madagascar,World Bank,income_per_person,20,0,0,False
+MDG,Madagascar,World Bank,life_expectancy,19,1,1,False
+MDG,Madagascar,World Bank,internet_users_pct,19,1,1,False
+MDG,Madagascar,World Bank,primary_completion_rate,19,1,1,False
+MDG,Madagascar,World Bank,secondary_enrolment_gross,13,7,4,False
+MDG,Madagascar,UN,preprimary_participation_pct,14,6,4,False
+MDG,Madagascar,UN,under5_mortality,19,1,1,False
+MDG,Madagascar,UN,extreme_poverty_pct,3,17,8,False
+MDG,Madagascar,UN,internet_users_pct_un,19,1,1,False
+MLI,Mali,World Bank,income_per_person,20,0,0,False
+MLI,Mali,World Bank,life_expectancy,19,1,1,False
+MLI,Mali,World Bank,internet_users_pct,19,1,1,False
+MLI,Mali,World Bank,primary_completion_rate,13,7,5,False
+MLI,Mali,World Bank,secondary_enrolment_gross,13,7,4,False
+MLI,Mali,UN,preprimary_participation_pct,10,10,4,False
+MLI,Mali,UN,under5_mortality,19,1,1,False
+MLI,Mali,UN,extreme_poverty_pct,4,16,8,False
+MLI,Mali,UN,internet_users_pct_un,19,1,1,False
+MOZ,Mozambique,World Bank,income_per_person,20,0,0,False
+MOZ,Mozambique,World Bank,life_expectancy,19,1,1,False
+MOZ,Mozambique,World Bank,internet_users_pct,19,1,1,False
+MOZ,Mozambique,World Bank,primary_completion_rate,15,5,3,False
+MOZ,Mozambique,World Bank,secondary_enrolment_gross,11,9,8,False
+MOZ,Mozambique,UN,preprimary_participation_pct,0,20,20,True
+MOZ,Mozambique,UN,under5_mortality,19,1,1,False
+MOZ,Mozambique,UN,extreme_poverty_pct,4,16,5,False
+MOZ,Mozambique,UN,internet_users_pct_un,19,1,1,False
+MRT,Mauritania,World Bank,income_per_person,20,0,0,False
+MRT,Mauritania,World Bank,life_expectancy,19,1,1,False
+MRT,Mauritania,World Bank,internet_users_pct,19,1,1,False
+MRT,Mauritania,World Bank,primary_completion_rate,11,9,5,False
+MRT,Mauritania,World Bank,secondary_enrolment_gross,14,6,5,False
+MRT,Mauritania,UN,preprimary_participation_pct,0,20,20,True
+MRT,Mauritania,UN,under5_mortality,19,1,1,False
+MRT,Mauritania,UN,extreme_poverty_pct,3,17,6,False
+MRT,Mauritania,UN,internet_users_pct_un,19,1,1,False
+MUS,Mauritius,World Bank,income_per_person,20,0,0,False
+MUS,Mauritius,World Bank,life_expectancy,19,1,1,False
+MUS,Mauritius,World Bank,internet_users_pct,19,1,1,False
+MUS,Mauritius,World Bank,primary_completion_rate,18,2,1,False
+MUS,Mauritius,World Bank,secondary_enrolment_gross,16,4,3,False
+MUS,Mauritius,UN,preprimary_participation_pct,17,3,2,False
+MUS,Mauritius,UN,under5_mortality,19,1,1,False
+MUS,Mauritius,UN,extreme_poverty_pct,3,17,8,False
+MUS,Mauritius,UN,internet_users_pct_un,19,1,1,False
+MWI,Malawi,World Bank,income_per_person,20,0,0,False
+MWI,Malawi,World Bank,life_expectancy,19,1,1,False
+MWI,Malawi,World Bank,internet_users_pct,19,1,1,False
+MWI,Malawi,World Bank,primary_completion_rate,13,7,4,False
+MWI,Malawi,World Bank,secondary_enrolment_gross,18,2,2,False
+MWI,Malawi,UN,preprimary_participation_pct,0,20,20,True
+MWI,Malawi,UN,under5_mortality,19,1,1,False
+MWI,Malawi,UN,extreme_poverty_pct,3,17,6,False
+MWI,Malawi,UN,internet_users_pct_un,19,1,1,False
+NAM,Namibia,World Bank,income_per_person,20,0,0,False
+NAM,Namibia,World Bank,life_expectancy,19,1,1,False
+NAM,Namibia,World Bank,internet_users_pct,19,1,1,False
+NAM,Namibia,World Bank,primary_completion_rate,16,4,2,False
+NAM,Namibia,World Bank,secondary_enrolment_gross,17,3,2,False
+NAM,Namibia,UN,preprimary_participation_pct,10,10,4,False
+NAM,Namibia,UN,under5_mortality,19,1,1,False
+NAM,Namibia,UN,extreme_poverty_pct,2,18,10,False
+NAM,Namibia,UN,internet_users_pct_un,19,1,1,False
+NER,Niger,World Bank,income_per_person,20,0,0,False
+NER,Niger,World Bank,life_expectancy,19,1,1,False
+NER,Niger,World Bank,internet_users_pct,19,1,1,False
+NER,Niger,World Bank,primary_completion_rate,15,5,2,False
+NER,Niger,World Bank,secondary_enrolment_gross,14,6,5,False
+NER,Niger,UN,preprimary_participation_pct,15,5,2,False
+NER,Niger,UN,under5_mortality,19,1,1,False
+NER,Niger,UN,extreme_poverty_pct,5,15,4,False
+NER,Niger,UN,internet_users_pct_un,19,1,1,False
+NGA,Nigeria,World Bank,income_per_person,20,0,0,False
+NGA,Nigeria,World Bank,life_expectancy,19,1,1,False
+NGA,Nigeria,World Bank,internet_users_pct,19,1,1,False
+NGA,Nigeria,World Bank,primary_completion_rate,5,15,15,False
+NGA,Nigeria,World Bank,secondary_enrolment_gross,15,5,2,False
+NGA,Nigeria,UN,preprimary_participation_pct,1,19,17,False
+NGA,Nigeria,UN,under5_mortality,19,1,1,False
+NGA,Nigeria,UN,extreme_poverty_pct,5,15,4,False
+NGA,Nigeria,UN,internet_users_pct_un,19,1,1,False
+OMN,Oman,World Bank,income_per_person,20,0,0,False
+OMN,Oman,World Bank,life_expectancy,19,1,1,False
+OMN,Oman,World Bank,internet_users_pct,19,1,1,False
+OMN,Oman,World Bank,primary_completion_rate,14,6,3,False
+OMN,Oman,World Bank,secondary_enrolment_gross,16,4,1,False
+OMN,Oman,UN,preprimary_participation_pct,14,6,3,False
+OMN,Oman,UN,under5_mortality,19,1,1,False
+OMN,Oman,UN,extreme_poverty_pct,0,20,20,True
+OMN,Oman,UN,internet_users_pct_un,19,1,1,False
+PSE,State of Palestine,World Bank,income_per_person,20,0,0,False
+PSE,State of Palestine,World Bank,life_expectancy,19,1,1,False
+PSE,State of Palestine,World Bank,internet_users_pct,17,3,2,False
+PSE,State of Palestine,World Bank,primary_completion_rate,17,3,2,False
+PSE,State of Palestine,World Bank,secondary_enrolment_gross,18,2,2,False
+PSE,State of Palestine,UN,preprimary_participation_pct,16,4,2,False
+PSE,State of Palestine,UN,under5_mortality,19,1,1,False
+PSE,State of Palestine,UN,extreme_poverty_pct,7,13,6,False
+PSE,State of Palestine,UN,internet_users_pct_un,17,3,2,False
+QAT,Qatar,World Bank,income_per_person,20,0,0,False
+QAT,Qatar,World Bank,life_expectancy,19,1,1,False
+QAT,Qatar,World Bank,internet_users_pct,19,1,1,False
+QAT,Qatar,World Bank,primary_completion_rate,17,3,1,False
+QAT,Qatar,World Bank,secondary_enrolment_gross,19,1,1,False
+QAT,Qatar,UN,preprimary_participation_pct,16,4,1,False
+QAT,Qatar,UN,under5_mortality,19,1,1,False
+QAT,Qatar,UN,extreme_poverty_pct,1,19,11,False
+QAT,Qatar,UN,internet_users_pct_un,19,1,1,False
+RWA,Rwanda,World Bank,income_per_person,20,0,0,False
+RWA,Rwanda,World Bank,life_expectancy,19,1,1,False
+RWA,Rwanda,World Bank,internet_users_pct,18,2,1,False
+RWA,Rwanda,World Bank,primary_completion_rate,14,6,2,False
+RWA,Rwanda,World Bank,secondary_enrolment_gross,18,2,1,False
+RWA,Rwanda,UN,preprimary_participation_pct,6,14,10,False
+RWA,Rwanda,UN,under5_mortality,19,1,1,False
+RWA,Rwanda,UN,extreme_poverty_pct,4,16,6,False
+RWA,Rwanda,UN,internet_users_pct_un,18,2,1,False
+SAU,Saudi Arabia,World Bank,income_per_person,20,0,0,False
+SAU,Saudi Arabia,World Bank,life_expectancy,19,1,1,False
+SAU,Saudi Arabia,World Bank,internet_users_pct,19,1,1,False
+SAU,Saudi Arabia,World Bank,primary_completion_rate,12,8,3,False
+SAU,Saudi Arabia,World Bank,secondary_enrolment_gross,13,7,3,False
+SAU,Saudi Arabia,UN,preprimary_participation_pct,9,11,9,False
+SAU,Saudi Arabia,UN,under5_mortality,19,1,1,False
+SAU,Saudi Arabia,UN,extreme_poverty_pct,0,20,20,True
+SAU,Saudi Arabia,UN,internet_users_pct_un,19,1,1,False
+SDN,Sudan,World Bank,income_per_person,20,0,0,False
+SDN,Sudan,World Bank,life_expectancy,19,1,1,False
+SDN,Sudan,World Bank,internet_users_pct,4,16,8,False
+SDN,Sudan,World Bank,primary_completion_rate,9,11,6,False
+SDN,Sudan,World Bank,secondary_enrolment_gross,14,6,6,False
+SDN,Sudan,UN,preprimary_participation_pct,2,18,12,False
+SDN,Sudan,UN,under5_mortality,19,1,1,False
+SDN,Sudan,UN,extreme_poverty_pct,2,18,11,False
+SDN,Sudan,UN,internet_users_pct_un,4,16,8,False
+SEN,Senegal,World Bank,income_per_person,20,0,0,False
+SEN,Senegal,World Bank,life_expectancy,19,1,1,False
+SEN,Senegal,World Bank,internet_users_pct,19,1,1,False
+SEN,Senegal,World Bank,primary_completion_rate,16,4,3,False
+SEN,Senegal,World Bank,secondary_enrolment_gross,13,7,3,False
+SEN,Senegal,UN,preprimary_participation_pct,16,4,3,False
+SEN,Senegal,UN,under5_mortality,19,1,1,False
+SEN,Senegal,UN,extreme_poverty_pct,3,17,6,False
+SEN,Senegal,UN,internet_users_pct_un,19,1,1,False
+SLE,Sierra Leone,World Bank,income_per_person,20,0,0,False
+SLE,Sierra Leone,World Bank,life_expectancy,19,1,1,False
+SLE,Sierra Leone,World Bank,internet_users_pct,19,1,1,False
+SLE,Sierra Leone,World Bank,primary_completion_rate,14,6,3,False
+SLE,Sierra Leone,World Bank,secondary_enrolment_gross,11,9,5,False
+SLE,Sierra Leone,UN,preprimary_participation_pct,11,9,6,False
+SLE,Sierra Leone,UN,under5_mortality,19,1,1,False
+SLE,Sierra Leone,UN,extreme_poverty_pct,2,18,7,False
+SLE,Sierra Leone,UN,internet_users_pct_un,19,1,1,False
+SOM,Somalia,World Bank,income_per_person,20,0,0,False
+SOM,Somalia,World Bank,life_expectancy,19,1,1,False
+SOM,Somalia,World Bank,internet_users_pct,16,4,2,False
+SOM,Somalia,World Bank,primary_completion_rate,0,20,20,True
+SOM,Somalia,World Bank,secondary_enrolment_gross,2,18,15,False
+SOM,Somalia,UN,preprimary_participation_pct,0,20,20,True
+SOM,Somalia,UN,under5_mortality,19,1,1,False
+SOM,Somalia,UN,extreme_poverty_pct,0,20,20,True
+SOM,Somalia,UN,internet_users_pct_un,16,4,2,False
+SSD,South Sudan,World Bank,income_per_person,0,20,20,True
+SSD,South Sudan,World Bank,life_expectancy,19,1,1,False
+SSD,South Sudan,World Bank,internet_users_pct,8,12,6,False
+SSD,South Sudan,World Bank,primary_completion_rate,1,19,14,False
+SSD,South Sudan,World Bank,secondary_enrolment_gross,3,17,8,False
+SSD,South Sudan,UN,preprimary_participation_pct,3,17,8,False
+SSD,South Sudan,UN,under5_mortality,19,1,1,False
+SSD,South Sudan,UN,extreme_poverty_pct,2,18,9,False
+SSD,South Sudan,UN,internet_users_pct_un,8,12,6,False
+STP,São Tomé and Príncipe,World Bank,income_per_person,20,0,0,False
+STP,São Tomé and Príncipe,World Bank,life_expectancy,19,1,1,False
+STP,São Tomé and Príncipe,World Bank,internet_users_pct,19,1,1,False
+STP,São Tomé and Príncipe,World Bank,primary_completion_rate,9,11,8,False
+STP,São Tomé and Príncipe,World Bank,secondary_enrolment_gross,11,9,8,False
+STP,São Tomé and Príncipe,UN,preprimary_participation_pct,9,11,10,False
+STP,São Tomé and Príncipe,UN,under5_mortality,19,1,1,False
+STP,São Tomé and Príncipe,UN,extreme_poverty_pct,2,18,8,False
+STP,São Tomé and Príncipe,UN,internet_users_pct_un,19,1,1,False
+SWZ,Eswatini,World Bank,income_per_person,20,0,0,False
+SWZ,Eswatini,World Bank,life_expectancy,19,1,1,False
+SWZ,Eswatini,World Bank,internet_users_pct,19,1,1,False
+SWZ,Eswatini,World Bank,primary_completion_rate,15,5,2,False
+SWZ,Eswatini,World Bank,secondary_enrolment_gross,10,10,9,False
+SWZ,Eswatini,UN,preprimary_participation_pct,1,19,14,False
+SWZ,Eswatini,UN,under5_mortality,19,1,1,False
+SWZ,Eswatini,UN,extreme_poverty_pct,2,18,9,False
+SWZ,Eswatini,UN,internet_users_pct_un,19,1,1,False
+SYC,Seychelles,World Bank,income_per_person,20,0,0,False
+SYC,Seychelles,World Bank,life_expectancy,19,1,1,False
+SYC,Seychelles,World Bank,internet_users_pct,18,2,1,False
+SYC,Seychelles,World Bank,primary_completion_rate,18,2,1,False
+SYC,Seychelles,World Bank,secondary_enrolment_gross,19,1,1,False
+SYC,Seychelles,UN,preprimary_participation_pct,12,8,5,False
+SYC,Seychelles,UN,under5_mortality,19,1,1,False
+SYC,Seychelles,UN,extreme_poverty_pct,3,17,7,False
+SYC,Seychelles,UN,internet_users_pct_un,18,2,1,False
+SYR,Syria,World Bank,income_per_person,17,3,3,False
+SYR,Syria,World Bank,life_expectancy,19,1,1,False
+SYR,Syria,World Bank,internet_users_pct,13,7,7,False
+SYR,Syria,World Bank,primary_completion_rate,13,7,6,False
+SYR,Syria,World Bank,secondary_enrolment_gross,13,7,6,False
+SYR,Syria,UN,preprimary_participation_pct,13,7,6,False
+SYR,Syria,UN,under5_mortality,19,1,1,False
+SYR,Syria,UN,extreme_poverty_pct,3,17,12,False
+SYR,Syria,UN,internet_users_pct_un,13,7,7,False
+TCD,Chad,World Bank,income_per_person,20,0,0,False
+TCD,Chad,World Bank,life_expectancy,19,1,1,False
+TCD,Chad,World Bank,internet_users_pct,19,1,1,False
+TCD,Chad,World Bank,primary_completion_rate,11,9,4,False
+TCD,Chad,World Bank,secondary_enrolment_gross,17,3,1,False
+TCD,Chad,UN,preprimary_participation_pct,9,11,5,False
+TCD,Chad,UN,under5_mortality,19,1,1,False
+TCD,Chad,UN,extreme_poverty_pct,3,17,6,False
+TCD,Chad,UN,internet_users_pct_un,19,1,1,False
+TGO,Togo,World Bank,income_per_person,20,0,0,False
+TGO,Togo,World Bank,life_expectancy,19,1,1,False
+TGO,Togo,World Bank,internet_users_pct,19,1,1,False
+TGO,Togo,World Bank,primary_completion_rate,17,3,1,False
+TGO,Togo,World Bank,secondary_enrolment_gross,6,14,5,False
+TGO,Togo,UN,preprimary_participation_pct,5,15,6,False
+TGO,Togo,UN,under5_mortality,19,1,1,False
+TGO,Togo,UN,extreme_poverty_pct,5,15,4,False
+TGO,Togo,UN,internet_users_pct_un,19,1,1,False
+TUN,Tunisia,World Bank,income_per_person,20,0,0,False
+TUN,Tunisia,World Bank,life_expectancy,19,1,1,False
+TUN,Tunisia,World Bank,internet_users_pct,17,3,2,False
+TUN,Tunisia,World Bank,primary_completion_rate,11,9,4,False
+TUN,Tunisia,World Bank,secondary_enrolment_gross,10,10,9,False
+TUN,Tunisia,UN,preprimary_participation_pct,0,20,20,True
+TUN,Tunisia,UN,under5_mortality,19,1,1,False
+TUN,Tunisia,UN,extreme_poverty_pct,3,17,5,False
+TUN,Tunisia,UN,internet_users_pct_un,19,1,1,False
+TZA,Tanzania,World Bank,income_per_person,20,0,0,False
+TZA,Tanzania,World Bank,life_expectancy,19,1,1,False
+TZA,Tanzania,World Bank,internet_users_pct,19,1,1,False
+TZA,Tanzania,World Bank,primary_completion_rate,16,4,1,False
+TZA,Tanzania,World Bank,secondary_enrolment_gross,10,10,4,False
+TZA,Tanzania,UN,preprimary_participation_pct,16,4,1,False
+TZA,Tanzania,UN,under5_mortality,19,1,1,False
+TZA,Tanzania,UN,extreme_poverty_pct,3,17,7,False
+TZA,Tanzania,UN,internet_users_pct_un,19,1,1,False
+UGA,Uganda,World Bank,income_per_person,20,0,0,False
+UGA,Uganda,World Bank,life_expectancy,19,1,1,False
+UGA,Uganda,World Bank,internet_users_pct,19,1,1,False
+UGA,Uganda,World Bank,primary_completion_rate,10,10,8,False
+UGA,Uganda,World Bank,secondary_enrolment_gross,1,19,18,False
+UGA,Uganda,UN,preprimary_participation_pct,1,19,15,False
+UGA,Uganda,UN,under5_mortality,19,1,1,False
+UGA,Uganda,UN,extreme_poverty_pct,4,16,6,False
+UGA,Uganda,UN,internet_users_pct_un,19,1,1,False
+YEM,Yemen,World Bank,income_per_person,0,20,20,True
+YEM,Yemen,World Bank,life_expectancy,19,1,1,False
+YEM,Yemen,World Bank,internet_users_pct,12,8,6,False
+YEM,Yemen,World Bank,primary_completion_rate,5,15,9,False
+YEM,Yemen,World Bank,secondary_enrolment_gross,6,14,9,False
+YEM,Yemen,UN,preprimary_participation_pct,3,17,9,False
+YEM,Yemen,UN,under5_mortality,19,1,1,False
+YEM,Yemen,UN,extreme_poverty_pct,1,19,11,False
+YEM,Yemen,UN,internet_users_pct_un,12,8,6,False
+ZAF,South Africa,World Bank,income_per_person,20,0,0,False
+ZAF,South Africa,World Bank,life_expectancy,19,1,1,False
+ZAF,South Africa,World Bank,internet_users_pct,19,1,1,False
+ZAF,South Africa,World Bank,primary_completion_rate,8,12,9,False
+ZAF,South Africa,World Bank,secondary_enrolment_gross,17,3,2,False
+ZAF,South Africa,UN,preprimary_participation_pct,7,13,9,False
+ZAF,South Africa,UN,under5_mortality,19,1,1,False
+ZAF,South Africa,UN,extreme_poverty_pct,4,16,7,False
+ZAF,South Africa,UN,internet_users_pct_un,19,1,1,False
+ZMB,Zambia,World Bank,income_per_person,20,0,0,False
+ZMB,Zambia,World Bank,life_expectancy,19,1,1,False
+ZMB,Zambia,World Bank,internet_users_pct,19,1,1,False
+ZMB,Zambia,World Bank,primary_completion_rate,8,12,12,False
+ZMB,Zambia,World Bank,secondary_enrolment_gross,1,19,18,False
+ZMB,Zambia,UN,preprimary_participation_pct,1,19,18,False
+ZMB,Zambia,UN,under5_mortality,19,1,1,False
+ZMB,Zambia,UN,extreme_poverty_pct,4,16,6,False
+ZMB,Zambia,UN,internet_users_pct_un,19,1,1,False
+ZWE,Zimbabwe,World Bank,income_per_person,20,0,0,False
+ZWE,Zimbabwe,World Bank,life_expectancy,19,1,1,False
+ZWE,Zimbabwe,World Bank,internet_users_pct,19,1,1,False
+ZWE,Zimbabwe,World Bank,primary_completion_rate,13,7,6,False
+ZWE,Zimbabwe,World Bank,secondary_enrolment_gross,2,18,12,False
+ZWE,Zimbabwe,UN,preprimary_participation_pct,13,7,6,False
+ZWE,Zimbabwe,UN,under5_mortality,19,1,1,False
+ZWE,Zimbabwe,UN,extreme_poverty_pct,3,17,6,False
+ZWE,Zimbabwe,UN,internet_users_pct_un,19,1,1,False
+DZA,Algeria,Wikipedia,hdi (one year only),1,0,0,False
+EGY,Egypt,Wikipedia,hdi (one year only),1,0,0,False
+LBY,Libya,Wikipedia,hdi (one year only),1,0,0,False
+MAR,Morocco,Wikipedia,hdi (one year only),1,0,0,False
+SDN,Sudan,Wikipedia,hdi (one year only),1,0,0,False
+TUN,Tunisia,Wikipedia,hdi (one year only),1,0,0,False
+BDI,Burundi,Wikipedia,hdi (one year only),1,0,0,False
+COM,Comoros,Wikipedia,hdi (one year only),1,0,0,False
+DJI,Djibouti,Wikipedia,hdi (one year only),1,0,0,False
+ERI,Eritrea,Wikipedia,hdi (one year only),1,0,0,False
+ETH,Ethiopia,Wikipedia,hdi (one year only),1,0,0,False
+KEN,Kenya,Wikipedia,hdi (one year only),1,0,0,False
+MDG,Madagascar,Wikipedia,hdi (one year only),1,0,0,False
+MWI,Malawi,Wikipedia,hdi (one year only),1,0,0,False
+MUS,Mauritius,Wikipedia,hdi (one year only),1,0,0,False
+MOZ,Mozambique,Wikipedia,hdi (one year only),1,0,0,False
+RWA,Rwanda,Wikipedia,hdi (one year only),1,0,0,False
+SYC,Seychelles,Wikipedia,hdi (one year only),1,0,0,False
+SOM,Somalia,Wikipedia,hdi (one year only),1,0,0,False
+SSD,South Sudan,Wikipedia,hdi (one year only),1,0,0,False
+UGA,Uganda,Wikipedia,hdi (one year only),1,0,0,False
+TZA,Tanzania,Wikipedia,hdi (one year only),1,0,0,False
+ZMB,Zambia,Wikipedia,hdi (one year only),1,0,0,False
+ZWE,Zimbabwe,Wikipedia,hdi (one year only),1,0,0,False
+AGO,Angola,Wikipedia,hdi (one year only),1,0,0,False
+CMR,Cameroon,Wikipedia,hdi (one year only),1,0,0,False
+CAF,Central African Republic,Wikipedia,hdi (one year only),1,0,0,False
+TCD,Chad,Wikipedia,hdi (one year only),1,0,0,False
+COG,Republic of the Congo,Wikipedia,hdi (one year only),1,0,0,False
+COD,Democratic Republic of the Congo,Wikipedia,hdi (one year only),1,0,0,False
+GNQ,Equatorial Guinea,Wikipedia,hdi (one year only),1,0,0,False
+GAB,Gabon,Wikipedia,hdi (one year only),1,0,0,False
+STP,São Tomé and Príncipe,Wikipedia,hdi (one year only),1,0,0,False
+BWA,Botswana,Wikipedia,hdi (one year only),1,0,0,False
+SWZ,Eswatini,Wikipedia,hdi (one year only),1,0,0,False
+LSO,Lesotho,Wikipedia,hdi (one year only),1,0,0,False
+NAM,Namibia,Wikipedia,hdi (one year only),1,0,0,False
+ZAF,South Africa,Wikipedia,hdi (one year only),1,0,0,False
+BEN,Benin,Wikipedia,hdi (one year only),1,0,0,False
+BFA,Burkina Faso,Wikipedia,hdi (one year only),1,0,0,False
+CPV,Cape Verde,Wikipedia,hdi (one year only),1,0,0,False
+CIV,Ivory Coast,Wikipedia,hdi (one year only),1,0,0,False
+GMB,The Gambia,Wikipedia,hdi (one year only),1,0,0,False
+GHA,Ghana,Wikipedia,hdi (one year only),1,0,0,False
+GIN,Guinea,Wikipedia,hdi (one year only),1,0,0,False
+GNB,Guinea-Bissau,Wikipedia,hdi (one year only),1,0,0,False
+LBR,Liberia,Wikipedia,hdi (one year only),1,0,0,False
+MLI,Mali,Wikipedia,hdi (one year only),1,0,0,False
+MRT,Mauritania,Wikipedia,hdi (one year only),1,0,0,False
+NER,Niger,Wikipedia,hdi (one year only),1,0,0,False
+NGA,Nigeria,Wikipedia,hdi (one year only),1,0,0,False
+SEN,Senegal,Wikipedia,hdi (one year only),1,0,0,False
+SLE,Sierra Leone,Wikipedia,hdi (one year only),1,0,0,False
+TGO,Togo,Wikipedia,hdi (one year only),1,0,0,False
+BHR,Bahrain,Wikipedia,hdi (one year only),1,0,0,False
+IRN,Iran,Wikipedia,hdi (one year only),1,0,0,False
+IRQ,Iraq,Wikipedia,hdi (one year only),1,0,0,False
+ISR,Israel,Wikipedia,hdi (one year only),1,0,0,False
+JOR,Jordan,Wikipedia,hdi (one year only),1,0,0,False
+KWT,Kuwait,Wikipedia,hdi (one year only),1,0,0,False
+LBN,Lebanon,Wikipedia,hdi (one year only),1,0,0,False
+OMN,Oman,Wikipedia,hdi (one year only),1,0,0,False
+PSE,State of Palestine,Wikipedia,hdi (one year only),1,0,0,False
+QAT,Qatar,Wikipedia,hdi (one year only),1,0,0,False
+SAU,Saudi Arabia,Wikipedia,hdi (one year only),1,0,0,False
+SYR,Syria,Wikipedia,hdi (one year only),1,0,0,False
+ARE,United Arab Emirates,Wikipedia,hdi (one year only),1,0,0,False
+YEM,Yemen,Wikipedia,hdi (one year only),1,0,0,False
