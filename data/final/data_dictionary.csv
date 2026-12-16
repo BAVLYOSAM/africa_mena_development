@@ -1,0 +1,20 @@
+column,type,meaning,unit,source,source_code,missing_%,example
+iso3,object,"Country code, ISO 3166-1 alpha-3",,config.yaml,,0.0,AGO
+country,object,Country name,,Wikipedia (UNDP HDI),,0.0,Angola
+region,object,"UN subregion in Africa, or Middle East",,config.yaml,,0.0,Middle Africa
+year,int64,Calendar year,year,,,0.0,2006
+income_per_person,float64,"GDP per capita, PPP",constant international $,World Bank WDI,NY.GDP.PCAP.PP.KD,4.9,9586.1754
+life_expectancy,float64,"Life expectancy at birth, both sexes",years,World Bank WDI,SP.DYN.LE00.IN,4.6,52.965
+internet_users_pct,float64,Individuals using the internet,% of population,World Bank WDI,IT.NET.USER.ZS,7.8,1.5
+primary_completion_rate,float64,Primary completion rate (can pass 100: includes late pupils),% of the age group,World Bank WDI,SE.PRM.CMPT.ZS,31.9,42.0464
+secondary_enrolment_gross,float64,"Secondary enrolment, gross (can pass 100: includes pupils of other ages)",% of the age group,World Bank WDI,SE.SEC.ENRR,40.5,22.799
+preprimary_participation_pct,float64,"Participation in organized learning, one year before primary",%,UN SDG API,SE_PRE_PARTN,49.8,68.7242
+under5_mortality,float64,Deaths before age 5,"per 1,000 live births",UN SDG API,SH_DYN_MORT,4.6,119.8424
+extreme_poverty_pct,float64,Population below the international poverty line,%,UN SDG API,SI_POV_DAY1,77.3,22.1
+internet_users_pct_un,float64,"Individuals using the internet, UN copy (used for checking)",% of population,UN SDG API,IT_USE_ii99,7.8,1.5
+hdi_2025,float64,"Human Development Index, 2025",0 to 1,Wikipedia (UNDP HDI),,0.0,0.624
+hdi_rank_2025,int64,"World HDI rank, 2025",1 is best,Wikipedia (UNDP HDI),,0.0,148
+hdi_rank_change,int64,"Change in world HDI rank, 2020-2025, as shown on the page","places, + is better",Wikipedia (UNDP HDI),,0.0,5
+hdi_growth_pct,float64,"Average annual HDI growth, 2010-2025, as shown on the page",% per year,Wikipedia (UNDP HDI),,1.5,0.99
+hdi_group,object,Section of the page the country is in,,Wikipedia (UNDP HDI),,0.0,Medium
+filled_values,int64,How many values in this row were filled by the gap rule,count,pipeline,,0.0,0
