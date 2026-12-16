@@ -1,0 +1,69 @@
+iso3,wikipedia_name,hdi_rank,hdi_rank_change,hdi,hdi_growth_pct,hdi_group,raw_row
+ARE,United Arab Emirates,12,11,0.95,0.51,Ultra high,15
+SAU,Saudi Arabia,30,7,0.922,0.69,Ultra high,32
+ISR,Israel,34,-9,0.912,0.14,Ultra high,36
+BHR,Bahrain,35,0,0.911,0.69,Ultra high,37
+QAT,Qatar,38,2,0.898,0.49,Very high,41
+OMN,Oman,54,-3,0.858,0.38,Very high,57
+KWT,Kuwait,55,4,0.857,0.32,Very high,59
+SYC,Seychelles,59,-12,0.851,0.77,Very high,62
+MUS,Mauritius,69,1,0.822,0.59,Very high,73
+IRN,Iran,80,1,0.804,0.28,Very high,83
+DZA,Algeria,93,9,0.775,0.48,High,97
+JOR,Jordan,103,-8,0.76,0.25,High,107
+GAB,Gabon,106,2,0.746,0.8,High,110
+TUN,Tunisia,106,-2,0.746,0.21,High,111
+EGY,Egypt,110,3,0.741,0.68,High,114
+LBN,Lebanon,111,-19,0.739,-0.11,High,115
+NAM,Namibia,112,5,0.738,1.17,High,116
+BWA,Botswana,115,-8,0.733,0.83,High,119
+ZAF,South Africa,118,-10,0.727,0.58,High,122
+LBY,Libya,120,1,0.722,-0.3,High,124
+MAR,Morocco,120,7,0.722,1.17,High,125
+CPV,Cape Verde,126,2,0.703,0.55,High,130
+IRQ,Iraq,128,1,0.696,0.45,Medium,133
+PSE,State of Palestine,132,-24,0.688,-0.04,Medium,137
+SWZ,Eswatini,133,4,0.686,1.63,Medium,138
+GNQ,Equatorial Guinea,137,-1,0.668,0.52,Medium,142
+COG,Republic of the Congo,140,0,0.655,0.35,Medium,145
+STP,São Tomé and Príncipe,141,0,0.642,0.84,Medium,146
+GHA,Ghana,142,2,0.64,0.94,Medium,147
+KEN,Kenya,143,6,0.635,0.96,Medium,148
+ZWE,Zimbabwe,147,2,0.626,1.15,Medium,152
+AGO,Angola,148,5,0.624,0.99,Medium,153
+COM,Comoros,149,3,0.621,1.02,Medium,154
+ZMB,Zambia,154,2,0.6,0.81,Medium,159
+CMR,Cameroon,156,-1,0.595,0.95,Medium,161
+RWA,Rwanda,157,5,0.593,1.1,Medium,162
+CIV,Ivory Coast,158,7,0.59,1.7,Medium,163
+UGA,Uganda,160,-2,0.585,0.84,Medium,165
+TGO,Togo,161,3,0.582,1.28,Medium,166
+MRT,Mauritania,162,-2,0.578,0.69,Medium,167
+TZA,Tanzania,163,-2,0.57,0.76,Medium,168
+NGA,Nigeria,164,2,0.568,0.85,Medium,169
+SYR,Syria,165,-8,0.563,-1.1,Medium,170
+LSO,Lesotho,166,2,0.56,1.15,Medium,171
+GMB,The Gambia,169,1,0.543,1.11,Low,175
+SEN,Senegal,169,0,0.543,0.91,Low,176
+COD,Democratic Republic of the Congo,171,9,0.534,1.22,Low,177
+ETH,Ethiopia,172,3,0.533,1.81,Low,178
+GNB,Guinea-Bissau,173,0,0.526,1.03,Low,179
+LBR,Liberia,174,1,0.522,1.07,Low,180
+DJI,Djibouti,175,3,0.521,1.88,Low,181
+BEN,Benin,176,-1,0.516,0.53,Low,182
+MWI,Malawi,176,-5,0.516,0.57,Low,183
+GIN,Guinea,178,3,0.513,1.2,Low,184
+ERI,Eritrea,179,0,0.51,0.79,Low,185
+MOZ,Mozambique,180,4,0.503,1.27,Low,186
+SLE,Sierra Leone,180,2,0.503,0.93,Low,187
+SDN,Sudan,183,-11,0.489,0.11,Low,189
+YEM,Yemen,184,1,0.487,-0.11,Low,190
+MDG,Madagascar,185,-2,0.48,-0.07,Low,191
+NER,Niger,186,2,0.466,2.04,Low,192
+BFA,Burkina Faso,187,-1,0.464,1.47,Low,193
+BDI,Burundi,188,-1,0.443,0.44,Low,194
+TCD,Chad,189,1,0.435,0.83,Low,195
+CAF,Central African Republic,190,2,0.432,1.3,Low,196
+MLI,Mali,191,-2,0.427,0.25,Low,197
+SOM,Somalia,192,0,0.416,,Low,198
+SSD,South Sudan,193,-1,0.41,-0.72,Low,199
