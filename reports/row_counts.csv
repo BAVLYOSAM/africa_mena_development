@@ -1,0 +1,4 @@
+source,raw_rows,rejected_rows,kept_rows,reconciles
+World Bank,398468,398128,340,True
+UN SDG API,36516,33219,3297,True
+Wikipedia,199,131,68,True
