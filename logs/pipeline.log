@@ -1,0 +1,305 @@
+2026-12-15T19:17:59Z INFO ===== INGESTION =====
+2026-12-15T19:18:03Z INFO Wikipedia: saved, 199 table rows
+2026-12-15T19:18:09Z INFO UN SE_PRE_PARTN: page 1 of 8
+2026-12-15T19:18:15Z INFO UN SE_PRE_PARTN: page 2 of 8
+2026-12-15T19:18:21Z INFO UN SE_PRE_PARTN: page 3 of 8
+2026-12-15T19:18:27Z INFO UN SE_PRE_PARTN: page 4 of 8
+2026-12-15T19:18:33Z INFO UN SE_PRE_PARTN: page 5 of 8
+2026-12-15T19:18:39Z INFO UN SE_PRE_PARTN: page 6 of 8
+2026-12-15T19:18:46Z INFO UN SE_PRE_PARTN: page 7 of 8
+2026-12-15T19:18:52Z INFO UN SE_PRE_PARTN: page 8 of 8
+2026-12-15T19:18:53Z INFO UN SE_PRE_PARTN: complete, 7484 rows
+2026-12-15T19:18:58Z INFO UN SH_DYN_MORT: page 1 of 13
+2026-12-15T19:19:04Z INFO UN SH_DYN_MORT: page 2 of 13
+2026-12-15T19:19:10Z INFO UN SH_DYN_MORT: page 3 of 13
+2026-12-15T19:19:19Z INFO UN SH_DYN_MORT: page 4 of 13
+2026-12-15T19:19:31Z INFO UN SH_DYN_MORT: page 5 of 13
+2026-12-15T19:19:42Z INFO UN SH_DYN_MORT: page 6 of 13
+2026-12-15T19:19:51Z INFO UN SH_DYN_MORT: page 7 of 13
+2026-12-15T19:20:00Z INFO UN SH_DYN_MORT: page 8 of 13
+2026-12-15T19:20:08Z INFO UN SH_DYN_MORT: page 9 of 13
+2026-12-15T19:20:15Z INFO UN SH_DYN_MORT: page 10 of 13
+2026-12-15T19:20:21Z INFO UN SH_DYN_MORT: page 11 of 13
+2026-12-15T19:20:28Z INFO UN SH_DYN_MORT: page 12 of 13
+2026-12-15T19:20:33Z INFO UN SH_DYN_MORT: page 13 of 13
+2026-12-15T19:20:35Z INFO UN SH_DYN_MORT: complete, 12597 rows
+2026-12-15T19:20:41Z INFO UN SI_POV_DAY1: page 1 of 9
+2026-12-15T19:20:50Z INFO UN SI_POV_DAY1: page 2 of 9
+2026-12-15T19:20:59Z INFO UN SI_POV_DAY1: page 3 of 9
+2026-12-15T19:21:12Z INFO UN SI_POV_DAY1: page 4 of 9
+2026-12-15T19:21:31Z INFO UN SI_POV_DAY1: page 5 of 9
+2026-12-15T19:21:39Z INFO UN SI_POV_DAY1: page 6 of 9
+2026-12-15T19:22:01Z WARNING attempt 1 failed (HTTPSConnectionPool(host='unstats.un.org', port=443): Max retries exceeded with url: /sdgapi/v1/sdg/Series/Data?seriesCode=SI_POV_DAY1&timePeriod=2006&timePeriod=2007&timePeriod=2008&timePeriod=2009&timePeriod=2010&timePeriod=2011&timePeriod=2012&timePeriod=2013&timePeriod=2014&timePeriod=2015&timePeriod=2016&timePeriod=2017&timePeriod=2018&timePeriod=2019&timePeriod=2020&timePeriod=2021&timePeriod=2022&timePeriod=2023&timePeriod=2024&timePeriod=2025&pageSize=1000&page=7 (Caused by ConnectTimeoutError(<HTTPSConnection(host='unstats.un.org', port=443) at 0x28b9dbaf970>, 'Connection to unstats.un.org timed out. (connect timeout=60)'))), retrying in 2s
+2026-12-15T19:22:24Z WARNING attempt 2 failed (HTTPSConnectionPool(host='unstats.un.org', port=443): Max retries exceeded with url: /sdgapi/v1/sdg/Series/Data?seriesCode=SI_POV_DAY1&timePeriod=2006&timePeriod=2007&timePeriod=2008&timePeriod=2009&timePeriod=2010&timePeriod=2011&timePeriod=2012&timePeriod=2013&timePeriod=2014&timePeriod=2015&timePeriod=2016&timePeriod=2017&timePeriod=2018&timePeriod=2019&timePeriod=2020&timePeriod=2021&timePeriod=2022&timePeriod=2023&timePeriod=2024&timePeriod=2025&pageSize=1000&page=7 (Caused by ConnectTimeoutError(<HTTPSConnection(host='unstats.un.org', port=443) at 0x28b9dbae890>, 'Connection to unstats.un.org timed out. (connect timeout=60)'))), retrying in 4s
+2026-12-15T19:22:53Z INFO UN SI_POV_DAY1: page 7 of 9
+2026-12-15T19:23:15Z WARNING attempt 1 failed (HTTPSConnectionPool(host='unstats.un.org', port=443): Max retries exceeded with url: /sdgapi/v1/sdg/Series/Data?seriesCode=SI_POV_DAY1&timePeriod=2006&timePeriod=2007&timePeriod=2008&timePeriod=2009&timePeriod=2010&timePeriod=2011&timePeriod=2012&timePeriod=2013&timePeriod=2014&timePeriod=2015&timePeriod=2016&timePeriod=2017&timePeriod=2018&timePeriod=2019&timePeriod=2020&timePeriod=2021&timePeriod=2022&timePeriod=2023&timePeriod=2024&timePeriod=2025&pageSize=1000&page=8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='unstats.un.org', port=443) at 0x28b9dbaf340>, 'Connection to unstats.un.org timed out. (connect timeout=60)'))), retrying in 2s
+2026-12-15T19:23:43Z INFO UN SI_POV_DAY1: page 8 of 9
+2026-12-15T19:24:11Z INFO UN SI_POV_DAY1: page 9 of 9
+2026-12-15T19:24:12Z INFO UN SI_POV_DAY1: complete, 8907 rows
+2026-12-15T19:24:33Z WARNING attempt 1 failed (HTTPSConnectionPool(host='unstats.un.org', port=443): Max retries exceeded with url: /sdgapi/v1/sdg/Series/Data?seriesCode=IT_USE_ii99&timePeriod=2006&timePeriod=2007&timePeriod=2008&timePeriod=2009&timePeriod=2010&timePeriod=2011&timePeriod=2012&timePeriod=2013&timePeriod=2014&timePeriod=2015&timePeriod=2016&timePeriod=2017&timePeriod=2018&timePeriod=2019&timePeriod=2020&timePeriod=2021&timePeriod=2022&timePeriod=2023&timePeriod=2024&timePeriod=2025&pageSize=1000&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='unstats.un.org', port=443) at 0x28b9dbaf130>, 'Connection to unstats.un.org timed out. (connect timeout=60)'))), retrying in 2s
+2026-12-15T19:24:45Z INFO UN IT_USE_ii99: page 1 of 8
+2026-12-15T19:25:06Z INFO UN IT_USE_ii99: page 2 of 8
+2026-12-15T19:25:23Z INFO UN IT_USE_ii99: page 3 of 8
+2026-12-15T19:25:39Z INFO UN IT_USE_ii99: page 4 of 8
+2026-12-15T19:25:55Z INFO UN IT_USE_ii99: page 5 of 8
+2026-12-15T19:26:09Z INFO UN IT_USE_ii99: page 6 of 8
+2026-12-15T19:26:22Z INFO UN IT_USE_ii99: page 7 of 8
+2026-12-15T19:28:53Z INFO ===== INGESTION =====
+2026-12-15T19:28:53Z INFO Wikipedia: already cached, skipped
+2026-12-15T19:28:53Z INFO UN SE_PRE_PARTN: complete, 7484 rows
+2026-12-15T19:28:53Z INFO UN SH_DYN_MORT: complete, 12597 rows
+2026-12-15T19:28:53Z INFO UN SI_POV_DAY1: complete, 8907 rows
+2026-12-15T19:29:14Z WARNING attempt 1 failed (HTTPSConnectionPool(host='unstats.un.org', port=443): Max retries exceeded with url: /sdgapi/v1/sdg/Series/Data?seriesCode=IT_USE_ii99&timePeriod=2006&timePeriod=2007&timePeriod=2008&timePeriod=2009&timePeriod=2010&timePeriod=2011&timePeriod=2012&timePeriod=2013&timePeriod=2014&timePeriod=2015&timePeriod=2016&timePeriod=2017&timePeriod=2018&timePeriod=2019&timePeriod=2020&timePeriod=2021&timePeriod=2022&timePeriod=2023&timePeriod=2024&timePeriod=2025&pageSize=1000&page=8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='unstats.un.org', port=443) at 0x20138b70a30>, 'Connection to unstats.un.org timed out. (connect timeout=60)'))), retrying in 2s
+2026-12-15T19:29:37Z WARNING attempt 2 failed (HTTPSConnectionPool(host='unstats.un.org', port=443): Max retries exceeded with url: /sdgapi/v1/sdg/Series/Data?seriesCode=IT_USE_ii99&timePeriod=2006&timePeriod=2007&timePeriod=2008&timePeriod=2009&timePeriod=2010&timePeriod=2011&timePeriod=2012&timePeriod=2013&timePeriod=2014&timePeriod=2015&timePeriod=2016&timePeriod=2017&timePeriod=2018&timePeriod=2019&timePeriod=2020&timePeriod=2021&timePeriod=2022&timePeriod=2023&timePeriod=2024&timePeriod=2025&pageSize=1000&page=8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='unstats.un.org', port=443) at 0x20138b711e0>, 'Connection to unstats.un.org timed out. (connect timeout=60)'))), retrying in 4s
+2026-12-15T19:30:19Z INFO UN IT_USE_ii99: page 8 of 8
+2026-12-15T19:30:20Z INFO UN IT_USE_ii99: complete, 7528 rows
+2026-12-15T19:30:20Z INFO World Bank: downloading about 270 MB, please wait
+2026-12-15T19:31:58Z INFO World Bank: saved, 398468 rows
+2026-12-15T19:31:59Z INFO manifest check: 41 of 41 files OK
+2026-12-15T19:32:01Z INFO saved reports/data_quality_report.md
+2026-12-15T19:32:01Z INFO finished
+2026-12-15T19:33:12Z INFO ===== INGESTION =====
+2026-12-15T19:33:14Z INFO manifest check: 41 of 41 files OK
+2026-12-15T19:33:17Z INFO saved reports/data_quality_report.md
+2026-12-15T19:33:17Z INFO ===== TRANSFORMATION =====
+2026-12-15T19:33:21Z INFO saved data/rejected/worldbank_unused_indicators.csv.gz (397138 rows)
+2026-12-15T19:33:21Z INFO saved data/interim/worldbank_selected_rows.csv (1330 rows)
+2026-12-15T19:33:21Z INFO saved data/interim/worldbank_table.csv (5320 rows)
+2026-12-15T19:33:24Z INFO saved data/rejected/un_split_or_invalid_rows.csv (36516 rows)
+2026-12-15T19:33:24Z INFO saved data/interim/un_selected_rows.csv (0 rows)
+2026-12-15T19:33:24Z ERROR pipeline stopped
+Traceback (most recent call last):
+  File "/sessions/rcw-01qgbzzk7qbpmmveqdnkocej/mnt/Data wrangling/team_XX_africa_mena/src/pipeline.py", line 130, in main
+    STAGES[name](cfg)
+  File "/sessions/rcw-01qgbzzk7qbpmmveqdnkocej/mnt/Data wrangling/team_XX_africa_mena/src/transformation.py", line 143, in run
+    transform_un(cfg, changes)
+  File "/sessions/rcw-01qgbzzk7qbpmmveqdnkocej/mnt/Data wrangling/team_XX_africa_mena/src/transformation.py", line 93, in transform_un
+    raise ValueError(f"no national totals found for: {missing}")
+ValueError: no national totals found for: ['preprimary_participation_pct', 'under5_mortality', 'extreme_poverty_pct', 'internet_users_pct_un']
+2026-12-15T19:33:38Z INFO ===== INGESTION =====
+2026-12-15T19:33:40Z INFO manifest check: 41 of 41 files OK
+2026-12-15T19:33:43Z INFO saved reports/data_quality_report.md
+2026-12-15T19:33:43Z INFO ===== TRANSFORMATION =====
+2026-12-15T19:33:47Z INFO saved data/rejected/worldbank_unused_indicators.csv.gz (397138 rows)
+2026-12-15T19:33:47Z INFO saved data/interim/worldbank_selected_rows.csv (1330 rows)
+2026-12-15T19:33:47Z INFO saved data/interim/worldbank_table.csv (5320 rows)
+2026-12-15T19:33:49Z INFO saved data/rejected/un_split_or_invalid_rows.csv (23078 rows)
+2026-12-15T19:33:50Z INFO saved data/interim/un_selected_rows.csv (13438 rows)
+2026-12-15T19:33:50Z INFO saved data/interim/un_table.csv (4939 rows)
+2026-12-15T19:33:50Z INFO saved data/rejected/wikipedia_not_country_rows.csv (6 rows)
+2026-12-15T19:33:50Z INFO saved data/interim/wikipedia_table.csv (193 rows)
+2026-12-15T19:33:50Z INFO transformation finished
+2026-12-15T19:33:50Z INFO ===== CLEANING =====
+2026-12-15T19:33:50Z INFO saved reports/fuzzy_match_review.csv (5 rows)
+2026-12-15T19:33:50Z INFO saved data/final/country_code_mapping.csv (68 rows)
+2026-12-15T19:33:50Z INFO saved data/rejected/worldbank_out_of_scope.csv (990 rows)
+2026-12-15T19:33:51Z INFO saved data/rejected/un_out_of_scope.csv (10141 rows)
+2026-12-15T19:33:51Z INFO saved data/rejected/wikipedia_out_of_scope.csv (125 rows)
+2026-12-15T19:33:51Z INFO saved data/interim/wikipedia_scoped.csv (68 rows)
+2026-12-15T19:33:51Z INFO saved data/interim/before_cleaning.csv (1360 rows)
+2026-12-15T19:33:51Z INFO saved data/interim/worldbank_clean.csv (1360 rows)
+2026-12-15T19:33:51Z INFO saved data/interim/un_clean.csv (1360 rows)
+2026-12-15T19:33:51Z INFO saved data/rejected/out_of_range_values.csv (4 rows)
+2026-12-15T19:33:51Z INFO saved data/interim/filled_values.csv (477 rows)
+2026-12-15T19:33:51Z INFO cleaning finished: 4 values removed, 477 filled
+2026-12-15T19:33:51Z INFO ===== TEXT =====
+2026-12-15T19:33:51Z INFO text rules: 12 of 12 tests passed
+2026-12-15T19:33:51Z INFO saved data/interim/wikipedia_clean.csv (68 rows)
+2026-12-15T19:33:51Z INFO text processing finished
+2026-12-15T19:33:51Z INFO ===== INTEGRATION =====
+2026-12-15T19:33:51Z INFO saved data/interim/merge_counts.csv (3 rows)
+2026-12-15T19:33:51Z INFO saved data/interim/merged.csv (1354 rows)
+2026-12-15T19:33:51Z INFO saved data/rejected/empty_country_years.csv (6 rows)
+2026-12-15T19:33:51Z INFO saved data/final/missing_coverage_report.csv (680 rows)
+2026-12-15T19:33:52Z INFO integration finished: 1354 rows
+2026-12-15T19:33:52Z INFO ===== ANALYSIS =====
+2026-12-15T19:33:52Z INFO saved data/final/change_10_years.csv (612 rows)
+2026-12-15T19:33:52Z INFO saved reports/figures/1_internet_users_egypt_neighbours.png
+2026-12-15T19:33:52Z INFO saved reports/figures/2_life_expectancy_vs_income.png
+2026-12-15T19:33:52Z INFO saved reports/figures/3_missing_per_indicator.png
+2026-12-15T19:33:52Z INFO saved reports/figures/4_missing_before_after.png
+2026-12-15T19:33:52Z INFO saved reports/figures/5_life_expectancy_before_after.png
+2026-12-15T19:33:52Z INFO saved reports/figures/6_main_merge_match.png
+2026-12-15T19:33:52Z INFO analysis finished
+2026-12-15T19:33:52Z INFO ===== VALIDATION =====
+2026-12-15T19:33:53Z INFO saved reports/row_counts.csv (3 rows)
+2026-12-15T19:33:55Z INFO manifest check: 41 of 41 files OK
+2026-12-15T19:33:55Z INFO validation: 14 of 14 checks passed
+2026-12-15T19:33:55Z INFO ===== PUBLISHING =====
+2026-12-15T19:33:55Z INFO saved data/final/country_development_profiles.csv (1354 rows)
+2026-12-15T19:33:55Z INFO saved data/final/data_dictionary.csv (19 rows)
+2026-12-15T19:33:55Z INFO published: 1354 rows, 19 columns
+2026-12-15T19:33:55Z INFO finished
+2026-12-15T19:48:57Z INFO Wikipedia: already cached, skipped
+2026-12-15T19:48:57Z INFO UN SE_PRE_PARTN: complete, 7484 rows
+2026-12-15T19:48:58Z INFO UN SH_DYN_MORT: complete, 12597 rows
+2026-12-15T19:48:58Z INFO UN SI_POV_DAY1: complete, 8907 rows
+2026-12-15T19:48:59Z INFO UN IT_USE_ii99: complete, 7528 rows
+2026-12-15T19:48:59Z INFO World Bank: already saved, skipped
+2026-12-15T19:49:01Z INFO manifest check: 41 of 41 files OK
+2026-12-15T19:49:04Z INFO saved reports/data_quality_report.md
+2026-12-15T19:51:39Z INFO ===== INGESTION =====
+2026-12-15T19:51:41Z INFO manifest check: 41 of 41 files OK
+2026-12-15T19:51:44Z INFO saved reports/data_quality_report.md
+2026-12-15T19:51:44Z INFO ===== TRANSFORMATION =====
+2026-12-15T19:51:48Z INFO saved data/rejected/worldbank_unused_indicators.csv.gz (397138 rows)
+2026-12-15T19:51:48Z INFO saved data/interim/worldbank_selected_rows.csv (1330 rows)
+2026-12-15T19:51:48Z INFO saved data/interim/worldbank_table.csv (5320 rows)
+2026-12-15T19:51:50Z INFO saved data/rejected/un_split_or_invalid_rows.csv (23078 rows)
+2026-12-15T19:51:51Z INFO saved data/interim/un_selected_rows.csv (13438 rows)
+2026-12-15T19:51:51Z INFO saved data/interim/un_table.csv (4939 rows)
+2026-12-15T19:51:51Z INFO saved data/rejected/invalid_dates.csv (0 rows)
+2026-12-15T19:51:51Z INFO saved data/rejected/wikipedia_not_country_rows.csv (6 rows)
+2026-12-15T19:51:51Z INFO saved data/interim/wikipedia_table.csv (193 rows)
+2026-12-15T19:51:51Z INFO transformation finished
+2026-12-15T19:51:51Z INFO ===== CLEANING =====
+2026-12-15T19:51:51Z INFO saved reports/fuzzy_match_review.csv (5 rows)
+2026-12-15T19:51:51Z INFO saved data/final/country_code_mapping.csv (68 rows)
+2026-12-15T19:51:51Z INFO saved data/rejected/worldbank_out_of_scope.csv (990 rows)
+2026-12-15T19:51:52Z INFO saved data/rejected/un_out_of_scope.csv (10141 rows)
+2026-12-15T19:51:52Z INFO saved data/rejected/wikipedia_out_of_scope.csv (125 rows)
+2026-12-15T19:51:52Z INFO saved data/interim/wikipedia_scoped.csv (68 rows)
+2026-12-15T19:51:52Z INFO saved data/interim/before_cleaning.csv (1360 rows)
+2026-12-15T19:51:52Z INFO saved data/interim/worldbank_clean.csv (1360 rows)
+2026-12-15T19:51:52Z INFO saved data/interim/un_clean.csv (1360 rows)
+2026-12-15T19:51:52Z INFO saved data/rejected/out_of_range_values.csv (4 rows)
+2026-12-15T19:51:52Z INFO saved data/interim/filled_values.csv (477 rows)
+2026-12-15T19:51:52Z INFO cleaning finished: 4 values removed, 477 filled
+2026-12-15T19:51:52Z INFO ===== TEXT =====
+2026-12-15T19:51:52Z INFO text rules: 12 of 12 tests passed
+2026-12-15T19:51:52Z INFO saved data/interim/wikipedia_clean.csv (68 rows)
+2026-12-15T19:51:52Z INFO text processing finished
+2026-12-15T19:51:52Z INFO ===== INTEGRATION =====
+2026-12-15T19:51:52Z INFO saved data/interim/merge_counts.csv (3 rows)
+2026-12-15T19:51:53Z INFO saved data/interim/merged.csv (1354 rows)
+2026-12-15T19:51:53Z INFO saved data/rejected/empty_country_years.csv (6 rows)
+2026-12-15T19:51:53Z INFO saved data/final/missing_coverage_report.csv (680 rows)
+2026-12-15T19:51:53Z INFO integration finished: 1354 rows
+2026-12-15T19:51:53Z INFO ===== ANALYSIS =====
+2026-12-15T19:51:53Z INFO saved data/final/change_10_years.csv (612 rows)
+2026-12-15T19:51:53Z INFO saved reports/figures/1_internet_users_egypt_neighbours.png
+2026-12-15T19:51:53Z INFO saved reports/figures/2_life_expectancy_vs_income.png
+2026-12-15T19:51:53Z INFO saved reports/figures/3_missing_per_indicator.png
+2026-12-15T19:51:53Z INFO saved reports/figures/4_missing_before_after.png
+2026-12-15T19:51:53Z INFO saved reports/figures/5_life_expectancy_before_after.png
+2026-12-15T19:51:54Z INFO saved reports/figures/6_main_merge_match.png
+2026-12-15T19:51:54Z INFO analysis finished
+2026-12-15T19:51:54Z INFO ===== VALIDATION =====
+2026-12-15T19:51:54Z INFO saved reports/row_counts.csv (3 rows)
+2026-12-15T19:51:56Z INFO manifest check: 41 of 41 files OK
+2026-12-15T19:51:56Z INFO validation: 15 of 15 checks passed
+2026-12-15T19:51:56Z INFO ===== PUBLISHING =====
+2026-12-15T19:51:56Z INFO saved data/final/country_development_profiles.csv (1354 rows)
+2026-12-15T19:51:56Z INFO saved data/final/data_dictionary.csv (19 rows)
+2026-12-15T19:51:56Z INFO published: 1354 rows, 19 columns
+2026-12-15T19:51:56Z INFO finished
+2026-12-15T19:52:43Z INFO ===== INGESTION =====
+2026-12-15T19:52:45Z INFO manifest check: 41 of 41 files OK
+2026-12-15T19:52:48Z INFO saved reports/data_quality_report.md
+2026-12-15T19:52:48Z INFO ===== TRANSFORMATION =====
+2026-12-15T19:52:52Z INFO saved data/rejected/worldbank_unused_indicators.csv.gz (397138 rows)
+2026-12-15T19:52:52Z INFO saved data/interim/worldbank_selected_rows.csv (1330 rows)
+2026-12-15T19:52:52Z INFO saved data/interim/worldbank_table.csv (5320 rows)
+2026-12-15T19:52:54Z INFO saved data/rejected/un_split_or_invalid_rows.csv (23078 rows)
+2026-12-15T19:52:55Z INFO saved data/interim/un_selected_rows.csv (13438 rows)
+2026-12-15T19:52:55Z INFO saved data/interim/un_table.csv (4939 rows)
+2026-12-15T19:52:55Z INFO saved data/rejected/invalid_dates.csv (0 rows)
+2026-12-15T19:52:55Z INFO saved data/rejected/wikipedia_not_country_rows.csv (6 rows)
+2026-12-15T19:52:55Z INFO saved data/interim/wikipedia_table.csv (193 rows)
+2026-12-15T19:52:55Z INFO transformation finished
+2026-12-15T19:52:55Z INFO ===== CLEANING =====
+2026-12-15T19:52:55Z INFO saved reports/fuzzy_match_review.csv (5 rows)
+2026-12-15T19:52:55Z INFO saved data/final/country_code_mapping.csv (68 rows)
+2026-12-15T19:52:55Z INFO saved data/rejected/worldbank_out_of_scope.csv (990 rows)
+2026-12-15T19:52:56Z INFO saved data/rejected/un_out_of_scope.csv (10141 rows)
+2026-12-15T19:52:56Z INFO saved data/rejected/wikipedia_out_of_scope.csv (125 rows)
+2026-12-15T19:52:56Z INFO saved data/interim/wikipedia_scoped.csv (68 rows)
+2026-12-15T19:52:56Z INFO saved data/interim/before_cleaning.csv (1360 rows)
+2026-12-15T19:52:56Z INFO saved data/interim/worldbank_clean.csv (1360 rows)
+2026-12-15T19:52:56Z INFO saved data/interim/un_clean.csv (1360 rows)
+2026-12-15T19:52:56Z INFO saved data/rejected/out_of_range_values.csv (4 rows)
+2026-12-15T19:52:56Z INFO saved data/interim/filled_values.csv (477 rows)
+2026-12-15T19:52:56Z INFO cleaning finished: 4 values removed, 477 filled
+2026-12-15T19:52:56Z INFO ===== TEXT =====
+2026-12-15T19:52:56Z INFO text rules: 12 of 12 tests passed
+2026-12-15T19:52:56Z INFO saved data/interim/wikipedia_clean.csv (68 rows)
+2026-12-15T19:52:56Z INFO text processing finished
+2026-12-15T19:52:56Z INFO ===== INTEGRATION =====
+2026-12-15T19:52:56Z INFO saved data/interim/merge_counts.csv (3 rows)
+2026-12-15T19:52:56Z INFO saved data/interim/merged.csv (1354 rows)
+2026-12-15T19:52:57Z INFO saved data/rejected/empty_country_years.csv (6 rows)
+2026-12-15T19:52:57Z INFO saved data/final/missing_coverage_report.csv (680 rows)
+2026-12-15T19:52:57Z INFO integration finished: 1354 rows
+2026-12-15T19:52:57Z INFO ===== ANALYSIS =====
+2026-12-15T19:52:57Z INFO saved data/final/change_10_years.csv (612 rows)
+2026-12-15T19:52:57Z INFO saved reports/figures/1_internet_users_egypt_neighbours.png
+2026-12-15T19:52:57Z INFO saved reports/figures/2_life_expectancy_vs_income.png
+2026-12-15T19:52:57Z INFO saved reports/figures/3_missing_per_indicator.png
+2026-12-15T19:52:57Z INFO saved reports/figures/4_missing_before_after.png
+2026-12-15T19:52:57Z INFO saved reports/figures/5_life_expectancy_before_after.png
+2026-12-15T19:52:57Z INFO saved reports/figures/6_main_merge_match.png
+2026-12-15T19:52:57Z INFO analysis finished
+2026-12-15T19:52:57Z INFO ===== VALIDATION =====
+2026-12-15T19:52:58Z INFO saved reports/row_counts.csv (3 rows)
+2026-12-15T19:53:00Z INFO manifest check: 41 of 41 files OK
+2026-12-15T19:53:00Z INFO validation: 15 of 15 checks passed
+2026-12-15T19:53:00Z INFO ===== PUBLISHING =====
+2026-12-15T19:53:00Z INFO saved data/final/country_development_profiles.csv (1354 rows)
+2026-12-15T19:53:00Z INFO saved data/final/data_dictionary.csv (19 rows)
+2026-12-15T19:53:00Z INFO published: 1354 rows, 19 columns
+2026-12-15T19:53:00Z INFO finished
+2026-12-15T20:07:08Z INFO ===== INGESTION =====
+2026-12-15T20:07:10Z INFO manifest check: 41 of 41 files OK
+2026-12-15T20:07:13Z INFO saved reports/data_quality_report.md
+2026-12-15T20:07:13Z INFO ===== TRANSFORMATION =====
+2026-12-15T20:07:17Z INFO saved data/rejected/worldbank_unused_indicators.csv.gz (397138 rows)
+2026-12-15T20:07:17Z INFO saved data/interim/worldbank_selected_rows.csv (1330 rows)
+2026-12-15T20:07:17Z INFO saved data/interim/worldbank_table.csv (5320 rows)
+2026-12-15T20:07:19Z INFO saved data/rejected/un_split_or_invalid_rows.csv (23078 rows)
+2026-12-15T20:07:20Z INFO saved data/interim/un_selected_rows.csv (13438 rows)
+2026-12-15T20:07:20Z INFO saved data/interim/un_table.csv (4939 rows)
+2026-12-15T20:07:20Z INFO saved data/rejected/invalid_dates.csv (0 rows)
+2026-12-15T20:07:20Z INFO saved data/rejected/wikipedia_not_country_rows.csv (6 rows)
+2026-12-15T20:07:20Z INFO saved data/interim/wikipedia_table.csv (193 rows)
+2026-12-15T20:07:20Z INFO transformation finished
+2026-12-15T20:07:20Z INFO ===== CLEANING =====
+2026-12-15T20:07:20Z INFO saved reports/fuzzy_match_review.csv (5 rows)
+2026-12-15T20:07:20Z INFO saved data/final/country_code_mapping.csv (68 rows)
+2026-12-15T20:07:20Z INFO saved data/rejected/worldbank_out_of_scope.csv (990 rows)
+2026-12-15T20:07:21Z INFO saved data/rejected/un_out_of_scope.csv (10141 rows)
+2026-12-15T20:07:21Z INFO saved data/rejected/wikipedia_out_of_scope.csv (125 rows)
+2026-12-15T20:07:21Z INFO saved data/interim/wikipedia_scoped.csv (68 rows)
+2026-12-15T20:07:21Z INFO saved data/interim/before_cleaning.csv (1360 rows)
+2026-12-15T20:07:21Z INFO saved data/interim/worldbank_clean.csv (1360 rows)
+2026-12-15T20:07:21Z INFO saved data/interim/un_clean.csv (1360 rows)
+2026-12-15T20:07:21Z INFO saved data/rejected/out_of_range_values.csv (4 rows)
+2026-12-15T20:07:21Z INFO saved data/interim/filled_values.csv (477 rows)
+2026-12-15T20:07:21Z INFO cleaning finished: 4 values removed, 477 filled
+2026-12-15T20:07:21Z INFO ===== TEXT =====
+2026-12-15T20:07:21Z INFO text rules: 12 of 12 tests passed
+2026-12-15T20:07:21Z INFO saved data/interim/wikipedia_clean.csv (68 rows)
+2026-12-15T20:07:21Z INFO text processing finished
+2026-12-15T20:07:21Z INFO ===== INTEGRATION =====
+2026-12-15T20:07:21Z INFO saved data/interim/merge_counts.csv (3 rows)
+2026-12-15T20:07:22Z INFO saved data/interim/merged.csv (1354 rows)
+2026-12-15T20:07:22Z INFO saved data/rejected/empty_country_years.csv (6 rows)
+2026-12-15T20:07:22Z INFO saved data/final/missing_coverage_report.csv (680 rows)
+2026-12-15T20:07:22Z INFO integration finished: 1354 rows
+2026-12-15T20:07:22Z INFO ===== ANALYSIS =====
+2026-12-15T20:07:22Z INFO saved data/final/change_10_years.csv (612 rows)
+2026-12-15T20:07:22Z INFO saved reports/figures/1_internet_users_egypt_neighbours.png
+2026-12-15T20:07:22Z INFO saved reports/figures/2_life_expectancy_vs_income.png
+2026-12-15T20:07:22Z INFO saved reports/figures/3_missing_per_indicator.png
+2026-12-15T20:07:22Z INFO saved reports/figures/4_missing_before_after.png
+2026-12-15T20:07:22Z INFO saved reports/figures/5_life_expectancy_before_after.png
+2026-12-15T20:07:23Z INFO saved reports/figures/6_main_merge_match.png
+2026-12-15T20:07:23Z INFO analysis finished
+2026-12-15T20:07:23Z INFO ===== VALIDATION =====
+2026-12-15T20:07:23Z INFO saved reports/row_counts.csv (3 rows)
+2026-12-15T20:07:25Z INFO manifest check: 41 of 41 files OK
+2026-12-15T20:07:25Z INFO validation: 15 of 15 checks passed
+2026-12-15T20:07:25Z INFO ===== PUBLISHING =====
+2026-12-15T20:07:25Z INFO saved data/final/country_development_profiles.csv (1354 rows)
+2026-12-15T20:07:25Z INFO saved data/final/data_dictionary.csv (19 rows)
+2026-12-15T20:07:25Z INFO published: 1354 rows, 19 columns
+2026-12-15T20:07:25Z INFO finished
